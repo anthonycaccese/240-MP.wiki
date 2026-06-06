@@ -2,12 +2,12 @@
 
 240-MP is a retro VCR style frontend to play local media or content from a local plex library on Raspberry Pi (preferably hooked up to a CRT TV).  It's built to work in conjuction with MPV which will be installed (or updated) as a dependency during install.
 
-## How to install
+## Install
 
 - [On a Raspberry Pi](https://github.com/anthonycaccese/240-MP/INSTALL.md#on-a-raspberry-pi)
 - [On macOS (ARM)](https://github.com/anthonycaccese/240-MP/INSTALL.md#on-macos-arm)
 
 ## Current modules
 
-- [Local Files](Module:-Local-Files)
-- [Plex](Module:-Plex)
+- [[Local Files | Module: Local Files]]
+- [[Plex | Module: Plex]]
