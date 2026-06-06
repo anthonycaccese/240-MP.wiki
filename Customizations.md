@@ -1,0 +1,32 @@
+## Color Schemes
+
+240-MP has a set of color schemes that you can change directly in settings...
+
+| Video 1 | Late Night |
+| --- | --- |
+| <img src="https://github.com/user-attachments/assets/4ef9be8e-329b-45ac-a7ab-3b242d83c5f5" /> | <img src="https://github.com/user-attachments/assets/04f34b15-1604-47cf-87e7-d1b86e737e18" /> |
+
+| Synthwave | Terminal | T-120 |
+| --- | --- | --- |
+| <img src="https://github.com/user-attachments/assets/c649b87e-aec9-4b49-bd5f-36ab7078afed" /> | <img src="https://github.com/user-attachments/assets/749df541-30b9-4b32-8f12-bbd3dfd504c5" /> | <img src="https://github.com/user-attachments/assets/a1aaa0be-f1b9-4ec1-847d-6da56da74dee" /> |
+
+It also supports the display of a user supplied color scheme...
+
+**Steps**
+
+1. Create a file called `custom_color_scheme.json` and place it in your configuration directory:
+    - On Raspberry Pi OS: `~/.local/share/240-MP/`
+    - On macOS: `~/Library/Application Support/240-MP/`
+2. Populate that file with the following content:
+    ```
+    {
+        "primary": "#FFFFFF",
+        "secondary": "#A1A1A1",
+        "tertiary": "#444444",
+        "surface": "#000000",
+        "accent": "#ff2c76"
+    }
+    ```
+3. Change the HEX values for each property to create your custom color scheme. HEX values must be in the standard 6 character format `#RRGGBB`
+4. Close/Reopen 240-MP, go to settings and change `Color Scheme` to `Custom`
+    - If you don't see the custom option check that your file is in the correct location, is named correctly and is formated correctly.
