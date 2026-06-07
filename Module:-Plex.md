@@ -6,7 +6,7 @@ Built using Plex's public API: https://developer.plex.tv/pms/
 
 ## Video Overview
 
-[![Watch on Youtube](https://github.com/user-attachments/assets/0d3ffe22-8793-4d1b-ad17-73fb5b888d9c)](https://www.youtube.com/watch?v=r-gylGDoELY&t=293s)
+[![Watch on Youtube](https://github.com/user-attachments/assets/0396026f-1893-4273-9830-3417c1a0eb5f)](https://www.youtube.com/watch?v=r-gylGDoELY&t=293s)
 
 ## To Enable
 
