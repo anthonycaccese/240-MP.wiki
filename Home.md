@@ -4,8 +4,8 @@
 
 ## Install
 
-- [On a Raspberry Pi](https://github.com/anthonycaccese/240-MP/INSTALL.md#on-a-raspberry-pi)
-- [On macOS (ARM)](https://github.com/anthonycaccese/240-MP/INSTALL.md#on-macos-arm)
+- [On a Raspberry Pi](https://github.com/anthonycaccese/240-MP/blob/main/INSTALL.md#on-a-raspberry-pi)
+- [On macOS (ARM)](https://github.com/anthonycaccese/240-MP/blob/main/INSTALL.md#on-macos-arm)
 
 ## Current modules
 
