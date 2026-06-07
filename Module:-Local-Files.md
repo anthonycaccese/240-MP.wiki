@@ -1,5 +1,9 @@
 Allows you to browse and view video content from a local or mounted directory.
 
+## Video Overview
+
+[![Watch on Youtube](https://github.com/user-attachments/assets/0d3ffe22-8793-4d1b-ad17-73fb5b888d9c)](https://www.youtube.com/watch?v=r-gylGDoELY&t=42s)
+
 ## Current Features
 
 **Browse**
