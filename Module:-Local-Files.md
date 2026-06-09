@@ -45,6 +45,67 @@ Folder browsing is supported as well so feel free to organize your files in the 
 
 Local Files also supports .m3u/.m3u8 playlists and you can use them to create playlists for things like a season of a given TV Show.  Combined with the `Resume Playback` setting, playlists can allow you to keep track of where you are in a given list of videos.
 
+### How to use a remote share for your media directory
+
+On a Raspberry Pi, CIFS Utilities can be used to map a remote share and then you can set that share to automount on boot through fstab.
+
+Here are the steps:
+
+1. Install CIFS utilities
+
+    CIFS should be included as part of Raspberry Pi OS Lite but if it's not simply run the following to install it:
+    ```bash
+    sudo apt update
+    sudo apt install cifs-utils
+    ```
+
+2. Create a mount point
+
+    Create a directory on your Pi where your remote files will be accessible. A common location is inside the `/mnt` directory.  Change `[YOUR_FOLDER_NAME]` in the below command to the name you'd like to use.
+    ```bash
+    sudo mkdir -p /mnt/[YOUR_FOLDER_NAME]
+    ```
+
+3. Mount your share to that mount point
+
+    Mount the network share replacing the placeholders with your server details and login credentials
+    ```bash
+    sudo mount -t cifs -o username=[YOUR_SHARE_USERNAME],password=[YOUR_SHARE_PASSWORD] //[YOUR_SHARE_IP]/[YOUR_SHARE_FOLDER] /mnt/[YOUR_FOLDER_NAME]
+    ```
+4. Mount the share automatically on boot
+
+    To ensure the share reconnects automatically every time the Pi boots, add an entry to your `fstab` file:
+    
+    - Open the file in the nano editor:
+        ```bash
+        sudo nano /etc/fstab
+        ```
+    - Add the following line to the bottom of the file:
+        ```bash
+        //[YOUR_SHARE_IP]/[YOUR_SHARE_FOLDER] /mnt/[YOUR_FOLDER_NAME] cifs credentials=/home/[YOUR_PI_USERNAME]/.smbcredentials,uid=1000,gid=1000,nofail 0 0
+        ```
+    - Note: The `nofail` option ensures your Pi will still boot properly if the network share is offline and the `.smbcredentials` file is where you'll store your share's username/password in the next step
+    - Save the file and exit
+
+5. Store your remote share credentials in `.smbcredentials`
+
+    When using `fstab`, it is best practice to store your credentials in a separate, hidden file so it isn't viewable by other users on the same pi:
+    1. Create a credentials file: 
+        ```bash
+        nano /home/[YOUR_PI_USERNAME]/.smbcredentials
+        ```
+    2. Add your username and password to that file: 
+        ```bash
+        username=[YOUR_SHARE_USERNAME]
+        password=[YOUR_SHARE_PASSWORD]
+        ```
+    3. Save the file and then restrict its permissions for security with:
+        ```bash
+        chmod 600 /home/[YOUR_PI_USERNAME]/.smbcredentials
+        ```
+
+    That's it, with those steps complete your remote share should automount on boot and you can update the local files media directory to point to your new directory in `/mnt/` to list files for playback from it.
+
 ## Future Ideas
 
 - Music/Audio playback support
