@@ -11,5 +11,6 @@
 
 ## Current modules
 
+- [[Ambient:Mode | Module: Ambient Mode]]
 - [[Local Files | Module: Local Files]]
 - [[Plex | Module: Plex]]
