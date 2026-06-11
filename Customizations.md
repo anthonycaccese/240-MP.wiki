@@ -10,6 +10,11 @@
 | --- | --- | --- |
 | <img src="https://github.com/user-attachments/assets/c649b87e-aec9-4b49-bd5f-36ab7078afed" /> | <img src="https://github.com/user-attachments/assets/749df541-30b9-4b32-8f12-bbd3dfd504c5" /> | <img src="https://github.com/user-attachments/assets/a1aaa0be-f1b9-4ec1-847d-6da56da74dee" /> |
 
+| Amber | Kinescope |
+| --- | --- |
+| <img src="https://github.com/user-attachments/assets/2134d873-2b69-4676-afaf-12b338d08902" /> | <img src="https://github.com/user-attachments/assets/bc7c0021-9c74-45aa-857d-7a74f92450d2" /> |
+
+
 It also supports the display of a user supplied color scheme...
 
 **Steps**
