@@ -107,6 +107,12 @@ Here are the steps:
 
     That's it, with those steps complete your remote share should automount on boot and you can update the local files media directory to point to your new directory in `/mnt/` to list files for playback from it.
 
+### How to use an external usb drive for your media directory
+
+On a Raspberry Pi OS Lite I've had great success using a tool called [pi-usb-automount](https://github.com/fasteddy516/pi-usb-automount)
+
+Just follow the install instructions in their Readme and you'll be good to go.  Drives will be mounted under `/media` (it handles both hot-plugging and mount on boot).  Then you can use the media directory browser in 240-MP settings to point to your connected drive.
+
 ## Future Ideas
 
 - Music/Audio playback support
