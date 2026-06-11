@@ -25,6 +25,7 @@ Allows you to browse and view video content from a local or mounted directory.
 | Enabled | On/Off | Sets if the Local Files module should display in the main module list when you start 240-MP. |
 | Media Directory | Default or User Selected | Allows you to choose where the Local Files module will look for content |
 | Loop Playback | On/Off | Defines if playback should loop or not |
+| Shuffle Playback | On/Off | Defines if playback should shuffle its items or not.  When this is turned on Resume Playback will not activate for playlists. |
 | Resume Playback | Ask/Always/Never | 'Ask' will present you with an option to restart playback or resume, 'Always' will resume without asking and 'Never' will restart playback from the beginning without asking |
 
 ## Adding content
