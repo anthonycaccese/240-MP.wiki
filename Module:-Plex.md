@@ -84,6 +84,4 @@ It's also worth noting the JWT token has a limited lifetime and refreshes on a r
 ## Future Ideas
 
 - Music Library support
-- Auto-play next episode
 - Optimized Version playback
-- "Advertise as player" support
