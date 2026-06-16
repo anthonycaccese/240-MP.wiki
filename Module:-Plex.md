@@ -49,6 +49,7 @@ Go to `Settings > Plex` and set `Enabled` to `On`
 | Libraries | Dynamic (based on the selected server) | Allows you to select which libraries you would like to display when browsing the selected server. |
 | Video Quality | Direct Playback and Transcoding Options | Direct playback will stream the video direct from plex to your device.  On a Raspberry Pi 4 I've had success with 1080p HEVC files but depending on bitrate your mileage may vary.  If you are trying to watch video that a Raspberry Pi can't natively decode then you can use this option to have your server transcode the content before sending to the Raspberry Pi for playback. |
 | Resume Playback | Ask/Always | `Ask` will present you with an option to restart playback or resume and `Always` will resume without asking. |
+| Auto Play Next Episode | On/Off | Defaults to off, if turned on it will auto play the next episode from a given season until the end of a season |
 | Sign Out | -- | Signs you out of plex and deauthorizes 240-MP from your account.  When you open the Plex module you will be presented with Pin Auth again. |
 
 ## Authentication Model
