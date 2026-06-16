@@ -239,6 +239,6 @@ This page provides an overview of the hardware setups and device tested so far w
             [all]
             ```
 
-## Others Notes
+## Other Notes
 
 * If you need to switch between modern displays and CRT monitors, ensure `/boot/firmware/config.txt` is updated accordingly to match your target output type.
