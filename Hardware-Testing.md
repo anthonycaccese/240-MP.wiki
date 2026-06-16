@@ -7,7 +7,7 @@ This page provides an overview of the hardware setups and device tested so far w
 | **[Raspberry Pi 3B](#raspberry-pi-3b)** | Up to 720p stable (1080p with transcode/low bitrates) | Yes (480i/576i) | Yes (up to 1080p) |
 | **[Raspberry Pi 3B+](#raspberry-pi-3b-1)** | Up to 1080p (Standard Bitrates) | Yes (480i/576i) | Yes (up to 1080p) |
 | **[Raspberry Pi 4B](#raspberry-pi-4b)** | Up to 1080p (High Bitrates / HEVC) | Yes (480i/576i) | Yes (up to 4K) |
-| **[Raspberry Pi 5](#raspberry-pi-5)** | Up to 4K | -- | Yes (up to 4K) |
+| **[Raspberry Pi 5](#raspberry-pi-5)** | Up to 4K | Yes (480i/576i) | Yes (up to 4K) |
 
 ## Details
 
@@ -199,6 +199,25 @@ This page provides an overview of the hardware setups and device tested so far w
 <img src="https://github.com/user-attachments/assets/90de069f-082e-4ce6-9966-3f5d9804b64c" alt="Raspberry Pi 5" />
 
 * **Video Playback:** Up to 4K
+* #### CRT TV Output
+    * **Method 1:** Composite via a custom soldered RCA port ([details](https://www.hackster.io/simon-vavpotic/raspberry-pi-5-how-to-make-composite-video-output-ab0ac3))
+        * Target Resolution: 480i/576i
+        * Cable Used: Composite cable for video + USB adapter for audio
+        * Configuration Tested (`config.txt`):
+            ```ini
+            # --- Global ---
+            disable_splash=1
+            # Composite
+            enable_tvout=1
+            sdtv_mode=0      # 0 = NTSC, 2 = PAL
+            sdtv_aspect=1    # 1 = 4:3
+            # --- Pi 4B ---
+            [pi4]
+            # Drivers & Video
+            dtoverlay=vc4-kms-v3d,cma-512,composite=1
+            # --- Global ---
+            [all]
+            ```
 * #### Modern TV Output
     * **Method 1:** HDMI Cable via the HDMI Port
         * Target Resolution: up to 4K
@@ -207,7 +226,6 @@ This page provides an overview of the hardware setups and device tested so far w
             ```ini
             # --- Global ---
             arm_64bit=1
-            disable_fw_kms_setup=1
             disable_splash=1
             disable_overscan=1
             dtparam=audio=on
