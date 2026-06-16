@@ -14,6 +14,7 @@ Allows you to browse and view video content from a local or mounted directory.
 - Supported file types: "mp4", "mkv", "avi", "mov", "m4v", "webm", "wmv", "flv", "f4v", "mpg", "mpeg", "vob"
 - Playlist support using m3u and m3u8 files
 - Loop playback support
+- Shuffle playback support
 - Progress save and resume
 - Switch audio/subtitle tracks during playback
 - Custom MPV OSC/OSD designed for CRT usage
