@@ -4,10 +4,10 @@ This page provides an overview of the hardware setups and device tested so far w
 
 | Device | Potential Video Playback | CRT TV Output | Modern TV Output |
 | :--- | :--- | :--- | :--- |
-| **Raspberry Pi 3B** | Up to 720p stable (1080p with transcode/low bitrates) | Yes (480i/576i) | Yes (up to 1080p) |
-| **Raspberry Pi 3B+** | Up to 1080p (Standard Bitrates) | Yes (480i/576i) | Yes (up to 1080p) |
-| **Raspberry Pi 4B** | Up to 1080p (High Bitrates / HEVC) | Yes (480i/576i) | Yes (up to 4K) |
-| **Raspberry Pi 5** | Up to 4K | -- | Yes (up to 4K) |
+| **[Raspberry Pi 3B](#raspberry-pi-3b)** | Up to 720p stable (1080p with transcode/low bitrates) | Yes (480i/576i) | Yes (up to 1080p) |
+| **[Raspberry Pi 3B+](#raspberry-pi-3b-1)** | Up to 1080p (Standard Bitrates) | Yes (480i/576i) | Yes (up to 1080p) |
+| **[Raspberry Pi 4B](#raspberry-pi-4b)** | Up to 1080p (High Bitrates / HEVC) | Yes (480i/576i) | Yes (up to 4K) |
+| **[Raspberry Pi 5](#raspberry-pi-5)** | Up to 4K | -- | Yes (up to 4K) |
 
 ## Details
 
