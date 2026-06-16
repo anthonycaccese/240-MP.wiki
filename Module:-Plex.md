@@ -29,6 +29,7 @@ Go to `Settings > Plex` and set `Enabled` to `On`
 - Subtitle track selection and playback switching 
 - Progress sync and resume
 - Custom MPV OSC/OSD designed for CRT usage
+- Auto play next episode for TV Libraries
 
 **Account**
 - Pin Auth via plex.tv/link
