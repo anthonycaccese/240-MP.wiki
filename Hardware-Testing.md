@@ -211,8 +211,8 @@ This page provides an overview of the hardware setups and device tested so far w
             enable_tvout=1
             sdtv_mode=0      # 0 = NTSC, 2 = PAL
             sdtv_aspect=1    # 1 = 4:3
-            # --- Pi 4B ---
-            [pi4]
+            # --- Pi 5 ---
+            [pi5]
             # Drivers & Video
             dtoverlay=vc4-kms-v3d,cma-512,composite=1
             # --- Global ---
