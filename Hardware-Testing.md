@@ -23,7 +23,6 @@ This page provides an overview of the devices tested so far with **240-MP**. Dep
         * Configuration Tested (`config.txt`):
             ```ini
             # --- Global ---
-            arm_64bit=1
             disable_fw_kms_setup=1
             disable_splash=1
             disable_overscan=1
@@ -51,7 +50,6 @@ This page provides an overview of the devices tested so far with **240-MP**. Dep
         * Configuration Tested (`config.txt`):
             ```ini
             # --- Global ---
-            arm_64bit=1
             disable_fw_kms_setup=1
             disable_splash=1
             disable_overscan=1
@@ -83,7 +81,6 @@ This page provides an overview of the devices tested so far with **240-MP**. Dep
         * Configuration Tested (`config.txt`):
             ```ini
             # --- Global ---
-            arm_64bit=1
             disable_fw_kms_setup=1
             disable_splash=1
             disable_overscan=1
@@ -111,7 +108,6 @@ This page provides an overview of the devices tested so far with **240-MP**. Dep
         * Configuration Tested (`config.txt`):
             ```ini
             # --- Global ---
-            arm_64bit=1
             disable_fw_kms_setup=1
             disable_splash=1
             disable_overscan=1
@@ -143,7 +139,6 @@ This page provides an overview of the devices tested so far with **240-MP**. Dep
         * Configuration Tested (`config.txt`):
             ```ini
             # --- Global ---
-            arm_64bit=1
             disable_fw_kms_setup=1
             disable_splash=1
             disable_overscan=1
@@ -171,7 +166,6 @@ This page provides an overview of the devices tested so far with **240-MP**. Dep
         * Configuration Tested (`config.txt`):
             ```ini
             # --- Global ---
-            arm_64bit=1
             disable_fw_kms_setup=1
             disable_splash=1
             disable_overscan=1
@@ -204,6 +198,7 @@ This page provides an overview of the devices tested so far with **240-MP**. Dep
             ```ini
             # --- Global ---
             disable_splash=1
+            disable_overscan=1
             # Composite
             enable_tvout=1
             sdtv_mode=0      # 0 = NTSC, 2 = PAL
@@ -222,7 +217,6 @@ This page provides an overview of the devices tested so far with **240-MP**. Dep
         * Configuration Tested (`config.txt`):
             ```ini
             # --- Global ---
-            arm_64bit=1
             disable_splash=1
             disable_overscan=1
             # HDMI
