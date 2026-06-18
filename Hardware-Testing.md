@@ -4,10 +4,10 @@ This page provides an overview of the devices tested so far with **240-MP**. Dep
 
 | Device | Potential Video Playback | CRT TV Output | Modern TV Output |
 | :--- | :--- | :--- | :--- |
-| **[Raspberry Pi 3B](#raspberry-pi-3b)** | Up to 1080p H264 | Yes (480i/576i) | Yes (up to 1080p) |
-| **[Raspberry Pi 3B+](#raspberry-pi-3b-1)** | Up to 1080p H264 | Yes (480i/576i) | Yes (up to 1080p) |
-| **[Raspberry Pi 4B](#raspberry-pi-4b)** | Up to 1080p H264/HEVC | Yes (480i/576i) | Yes (up to 4K) |
-| **[Raspberry Pi 5](#raspberry-pi-5)** | Up to 4K HEVC | Yes (480i/576i) | Yes (up to 4K) |
+| **[Raspberry Pi 3B](#raspberry-pi-3b)** | Up to 1080p H264 | Yes (480i/576i) | Yes |
+| **[Raspberry Pi 3B+](#raspberry-pi-3b-1)** | Up to 1080p H264 | Yes (480i/576i) | Yes |
+| **[Raspberry Pi 4B](#raspberry-pi-4b)** | Up to 1080p H264/HEVC | Yes (480i/576i) | Yes |
+| **[Raspberry Pi 5](#raspberry-pi-5)** | Up to 4K HEVC | Yes (480i/576i) | Yes |
 
 ## Details
 
