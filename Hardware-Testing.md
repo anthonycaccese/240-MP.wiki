@@ -55,7 +55,6 @@ This page provides an overview of the hardware setups and device tested so far w
             disable_fw_kms_setup=1
             disable_splash=1
             disable_overscan=1
-            dtparam=audio=on
             # HDMI
             display_auto_detect=1
             hdmi_force_hotplug=1
@@ -116,7 +115,6 @@ This page provides an overview of the hardware setups and device tested so far w
             disable_fw_kms_setup=1
             disable_splash=1
             disable_overscan=1
-            dtparam=audio=on
             # HDMI
             display_auto_detect=1
             hdmi_force_hotplug=1
@@ -177,7 +175,6 @@ This page provides an overview of the hardware setups and device tested so far w
             disable_fw_kms_setup=1
             disable_splash=1
             disable_overscan=1
-            dtparam=audio=on
             # HDMI
             display_auto_detect=1
             hdmi_force_hotplug=1
@@ -228,7 +225,6 @@ This page provides an overview of the hardware setups and device tested so far w
             arm_64bit=1
             disable_splash=1
             disable_overscan=1
-            dtparam=audio=on
             # HDMI
             display_auto_detect=1
             hdmi_force_hotplug=1
