@@ -1,4 +1,4 @@
-This page provides an overview of the hardware setups and device tested so far with **240-MP**. Depending on your device, performance levels and output capabilities (especially for analog/CRT configurations) will vary.
+This page provides an overview of the devices tested so far with **240-MP**. Depending on your device, performance and playback (especially for analog/CRT configurations) will vary.
 
 ## Summary
 
