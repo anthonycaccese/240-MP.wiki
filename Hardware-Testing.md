@@ -4,9 +4,9 @@ This page provides an overview of the devices tested so far with **240-MP**. Dep
 
 | Device | Video Playback | CRT TV Output | Modern TV Output |
 | :--- | :--- | :--- | :--- |
-| **[Raspberry Pi 3B](#raspberry-pi-3b) / [3B+](#raspberry-pi-3b-1)** | Up to 720 or 1080p H264 * | Yes (480i/576i) | Yes |
-| **[Raspberry Pi 4B](#raspberry-pi-4b)** | Up to 1080p H264/HEVC | Yes (480i/576i) | Yes |
-| **[Raspberry Pi 5](#raspberry-pi-5)** | Up to 4K HEVC | Yes (480i/576i) | Yes |
+| **[Raspberry Pi 3B](#raspberry-pi-3b) / [3B+](#raspberry-pi-3b-1)** | Up to 720 or 1080p H264 * | Yes (480i/576i via composite) | Yes |
+| **[Raspberry Pi 4B](#raspberry-pi-4b)** | Up to 1080p H264/HEVC | Yes (480i/576i via composite) | Yes |
+| **[Raspberry Pi 5](#raspberry-pi-5)** | Up to 4K HEVC | Yes (480i/576i via composite) | Yes |
 
 > [!NOTE]
 > On a Pi3b/3b+, video playback performance will depend on the video/decode settings used for MPV. The default config enables 1080p playback at the expense of crop not working for 1080p/720p videos. Please read the details in the Pi3 sections below
