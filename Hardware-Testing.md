@@ -2,12 +2,14 @@ This page provides an overview of the devices tested so far with **240-MP**. Dep
 
 ## Summary
 
-| Device | Potential Video Playback | CRT TV Output | Modern TV Output |
+| Device | Video Playback | CRT TV Output | Modern TV Output |
 | :--- | :--- | :--- | :--- |
-| **[Raspberry Pi 3B](#raspberry-pi-3b)** | Up to 1080p H264 | Yes (480i/576i) | Yes |
-| **[Raspberry Pi 3B+](#raspberry-pi-3b-1)** | Up to 1080p H264 | Yes (480i/576i) | Yes |
+| **[Raspberry Pi 3B/3B+](#raspberry-pi-3b)** | Up to 720 or 1080p H264 * | Yes (480i/576i) | Yes |
 | **[Raspberry Pi 4B](#raspberry-pi-4b)** | Up to 1080p H264/HEVC | Yes (480i/576i) | Yes |
 | **[Raspberry Pi 5](#raspberry-pi-5)** | Up to 4K HEVC | Yes (480i/576i) | Yes |
+
+> [!NOTE]
+> On a Pi3b/3b+, video playback performance will depend on the video/decode settings used for MPV. The default config enables 1080p playback at the expense of crop not working for 1080p videos. Please read the details in the Pi3 sections below
 
 ## Details
 
@@ -20,6 +22,11 @@ This page provides an overview of the devices tested so far with **240-MP**. Dep
     * **Method 1:** Composite via the 3.5mm TRRS Composite A/V Jack
         * Target Resolution: 480i/576i
         * Cable Used: Adafruit A/V Composite Cable
+        * MPV video/decode params: `--vo=gpu --gpu-context=drm --hwdec=v4l2m2m`
+            * This profile enables smooth 1080p H264 video playback at the expense of the crop feature not working for 1080p videos.
+            * If crop is important for your use case then on a Pi3 you can change the video decode settings to `--vo=drm --hwdec=v4l2m2m-copy`
+            * With that profile 1080p playback will not be smooth on a Pi3 however 720p and below still works very well.
+            * Details on how to change the profile can be found [here](https://github.com/anthonycaccese/240-MP/blob/main/BUILDING.md#video-decode-tuning-mpv_video_args).
         * Configuration Tested (`config.txt`):
             ```ini
             # --- Global ---
@@ -47,6 +54,11 @@ This page provides an overview of the devices tested so far with **240-MP**. Dep
     * **Method 1:** HDMI Cable via the HDMI Port
         * Target Resolution: up to 1080p
         * Cable Used: Standard HDMI Cable
+        * MPV video/decode params: `--vo=gpu --gpu-context=drm --hwdec=v4l2m2m`
+            * This profile enables smooth 1080p H264 video playback at the expense of the crop feature not working for 1080p videos.
+            * If crop is important for your use case then on a Pi3 you can change the video decode settings to `--vo=drm --hwdec=v4l2m2m-copy`
+            * With that profile 1080p playback will not be smooth on a Pi3 however 720p and below still works very well.
+            * Details on how to change the profile can be found [here](https://github.com/anthonycaccese/240-MP/blob/main/BUILDING.md#video-decode-tuning-mpv_video_args).
         * Configuration Tested (`config.txt`):
             ```ini
             # --- Global ---
@@ -78,6 +90,11 @@ This page provides an overview of the devices tested so far with **240-MP**. Dep
     * **Method 1:** Composite via the 3.5mm TRRS Composite A/V Jack
         * Target Resolution: 480i/576i
         * Cable Used: Adafruit A/V Composite Cable
+        * MPV video/decode params: `--vo=gpu --gpu-context=drm --hwdec=v4l2m2m`
+            * This profile enables smooth 1080p H264 video playback at the expense of the crop feature not working for 1080p videos.
+            * If crop is important for your use case then on a Pi3 you can change the video decode settings to `--vo=drm --hwdec=v4l2m2m-copy`
+            * With that profile 1080p playback will not be smooth on a Pi3 however 720p and below still works very well.
+            * Details on how to change the profile can be found [here](https://github.com/anthonycaccese/240-MP/blob/main/BUILDING.md#video-decode-tuning-mpv_video_args).
         * Configuration Tested (`config.txt`):
             ```ini
             # --- Global ---
@@ -105,6 +122,11 @@ This page provides an overview of the devices tested so far with **240-MP**. Dep
     * **Method 1:** HDMI Cable via the HDMI Port
         * Target Resolution: up to 1080p
         * Cable Used: Standard HDMI Cable
+        * MPV video/decode params: `--vo=gpu --gpu-context=drm --hwdec=v4l2m2m`
+            * This profile enables smooth 1080p H264 video playback at the expense of the crop feature not working for 1080p videos.
+            * If crop is important for your use case then on a Pi3 you can change the video decode settings to `--vo=drm --hwdec=v4l2m2m-copy`
+            * With that profile 1080p playback will not be smooth on a Pi3 however 720p and below still works very well.
+            * Details on how to change the profile can be found [here](https://github.com/anthonycaccese/240-MP/blob/main/BUILDING.md#video-decode-tuning-mpv_video_args).
         * Configuration Tested (`config.txt`):
             ```ini
             # --- Global ---
