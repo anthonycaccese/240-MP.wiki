@@ -158,6 +158,7 @@ This page provides an overview of the devices tested so far with **240-MP**. Dep
     * **Method 1:** Composite via the 3.5mm TRRS Composite A/V Jack
         * Target Resolution: 480i/576i
         * Cable Used: Adafruit A/V Composite Cable
+        * MPV video/decode params: `--vo=drm --hwdec=v4l2m2m-copy`
         * Configuration Tested (`config.txt`):
             ```ini
             # --- Global ---
@@ -185,6 +186,7 @@ This page provides an overview of the devices tested so far with **240-MP**. Dep
     * **Method 1:** HDMI Cable via the HDMI Port
         * Target Resolution: up to 4K
         * Cable Used: Standard HDMI Cable
+        * MPV video/decode params: `--vo=drm --hwdec=v4l2m2m-copy`
         * Configuration Tested (`config.txt`):
             ```ini
             # --- Global ---
@@ -216,6 +218,7 @@ This page provides an overview of the devices tested so far with **240-MP**. Dep
     * **Method 1:** Composite via a custom soldered RCA port ([details](https://www.hackster.io/simon-vavpotic/raspberry-pi-5-how-to-make-composite-video-output-ab0ac3))
         * Target Resolution: 480i/576i
         * Cable Used: Composite cable for video + USB adapter for audio
+        * MPV video/decode params: `--vo=drm --hwdec=auto-safe`
         * Configuration Tested (`config.txt`):
             ```ini
             # --- Global ---
@@ -236,6 +239,7 @@ This page provides an overview of the devices tested so far with **240-MP**. Dep
     * **Method 1:** HDMI Cable via the HDMI Port
         * Target Resolution: up to 4K
         * Cable Used: Standard HDMI Cable
+        * MPV video/decode params: `--vo=drm --hwdec=auto-safe`
         * Configuration Tested (`config.txt`):
             ```ini
             # --- Global ---
