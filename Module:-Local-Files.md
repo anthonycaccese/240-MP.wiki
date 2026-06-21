@@ -7,7 +7,7 @@ Allows you to browse and view video content from a local or mounted directory.
 ## Current Features
 
 **Browse**
-- Folder browsing
+- Folder browsing (including symlinks)
 - M3U playlist directory creation
 
 **Playback (through MPV)**
