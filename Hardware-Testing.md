@@ -1,4 +1,6 @@
-This page provides an overview of the devices tested so far with **240-MP**. Depending on your device, performance and playback (especially for analog/CRT configurations) will vary.
+This page provides an overview of the devices tested so far with **240-MP**. Depending on your device, performance and playback (especially for analog/CRT configurations) will vary.  
+
+If you have a working configuration that you don't see listed here, please add the details to [this discussion](https://github.com/anthonycaccese/240-MP/discussions/44) and we'll look to get it added here for everyone to see.
 
 ## Summary
 
