@@ -1,5 +1,5 @@
 This page shares links to other projects that I think are amazing.  Specifically ones related to helping you create a retro media experience.  None of these are affiliated directly with 240-MP, they are just projects I am glad exist because they are awesome.
 
-- [Retro Media Shuffler](https://www.youtube.com/watch?v=k_Sn5T1f0yI) - a custom Raspberry Pi-based media player designed to make personal media libraries feel more like old-school TV, VHS, cable boxes, and physical media devices
+- [Retro Media Shuffler](https://www.youtube.com/watch?v=k_Sn5T1f0yI): a custom Raspberry Pi-based media player designed to make personal media libraries feel more like old-school TV, VHS, cable boxes, and physical media devices
 - [FieldStation42](https://github.com/shane-mason/FieldStation42): turns your Linux computer or Raspberry Pi into a broadcast and cable TV simulator
 - [MediaWave2000](https://github.com/Mamaweegee123/MediaWave2000): a simple to use cable TV simulator.  Put your videos in folders, open MediaWave2000, and watch TV!
