@@ -184,6 +184,45 @@ If you have a working configuration that you don't see listed here, please add t
             # --- Global ---
             [all]
             ```
+    * **Method 2:** VGA / S Video / Composite via the VGA666 Pihat
+        * Credit: [bighomso](https://github.com/anthonycaccese/240-MP/discussions/44#discussioncomment-17402183)
+        * Target Resolution: 480i/576i
+        * Cable Used: Generic VGA and S-Video/Composite
+        * Devices Used: [VGA666 Pihat adaptor](https://www.aliexpress.com/item/32801996414.html) + [VGA to AV Signal Adapter](https://www.aliexpress.com/item/1005005274323096.html)
+        * MPV video/decode params: `--vo=drm --hwdec=v4l2m2m-copy`
+        * Configuration Tested (`config.txt`):
+            ```ini
+            # --- Global ---
+            arm_64bit=1
+            disable_fw_kms_setup=1
+            disable_splash=1
+            disable_overscan=1
+            dtparam=audio=on
+
+            # --- VGA666 Out --- 
+            dtoverlay=vga666
+            enable_dpi_lcd=1
+            display_default_lcd=1
+
+            # --- Pi 4B ---
+            [pi4]
+
+            # Drivers & Video
+            dtoverlay=vc4-fkms-v3d,cma-256
+            dtoverlay=rpivid-v4l2
+
+            # Overclocking
+            over_voltage=2
+            arm_freq=1750
+            gpu_freq=600
+
+            # --- Global ---
+            [all]
+            dtparam=spi=on
+            dtparam=i2c_arm=on
+            enable_uart=1
+            dtoverlay=w1-gpio
+            ```
 * #### Modern TV Output
     * **Method 1:** HDMI Cable via the HDMI Port
         * Target Resolution: up to 4K
