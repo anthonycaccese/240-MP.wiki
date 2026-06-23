@@ -276,6 +276,34 @@ If you have a working configuration that you don't see listed here, please add t
             # --- Global ---
             [all]
             ```
+    * **Method 2:** HDMI-to-RGB ([details](https://github.com/anthonycaccese/240-MP/issues/13#issuecomment-4706639210))
+        * Credit: [butterrsoft](https://github.com/anthonycaccese/240-MP/issues/13#issuecomment-4706639210)
+        * Target Resolution: 480i
+        * Cable Used: Please read the [details](https://github.com/anthonycaccese/240-MP/issues/13#issuecomment-4706639210) as its a bit more involved than just a cable set up (it requires a custom EDID to be programed either on the dongle or the Pi)
+        * MPV video/decode params: `--vo=drm --hwdec=auto-safe`
+        * Configuration Tested (`config.txt`):
+            ```ini
+            # --- Global ---
+
+            arm_64bit=1
+            disable_fw_kms_setup=1
+            disable_splash=1
+            disable_overscan=1
+            dtparam=audio=on
+
+            # HDMI
+            display_auto_detect=1
+            hdmi_force_hotplug=1
+
+            # --- Pi 5 ---
+            [pi5]
+
+            # Drivers & Video
+            dtoverlay=vc4-kms-v3d
+
+            # --- Global ---
+            [all]
+            ```
 * #### Modern TV Output
     * **Method 1:** HDMI Cable via the HDMI Port
         * Target Resolution: up to 4K
