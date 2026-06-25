@@ -14,24 +14,53 @@
 | --- | --- |
 | <img src="https://github.com/user-attachments/assets/2134d873-2b69-4676-afaf-12b338d08902" /> | <img src="https://github.com/user-attachments/assets/bc7c0021-9c74-45aa-857d-7a74f92450d2" /> |
 
-
-It also supports the display of a user supplied color scheme...
+It also supports the display of user supplied color schemes...
 
 **Steps**
 
-1. Create a file called `custom_color_scheme.json` and place it in your configuration directory:
+1. Create a file called `custom_color_schemes.json` and place it in your configuration directory:
     - On Raspberry Pi OS: `~/.local/share/240-MP/`
     - On macOS: `~/Library/Application Support/240-MP/`
 2. Populate that file with the following content:
     ```
     {
+        "THEMENAME": {
+            "primary": "#FFFFFF",
+            "secondary": "#A1A1A1",
+            "tertiary": "#444444",
+            "surface": "#000000",
+            "accent": "#ff2c76"
+        }
+    }
+    ```
+3. Change the HEX values for each property to create your custom color scheme. HEX values must be in the standard 6 character format `#RRGGBB`
+4. Change the THEMENAME to be the name you would like your theme to display as in the interface
+5. Close/Reopen 240-MP, go to settings and change `Color Scheme` to your theme name
+    - If you don't see your theme name as an option check that your file is in the correct location, is named correctly and is formatted correctly.
+
+This structure also allows you to add multiple themes in the same file.  As an example:
+```
+{
+    "2064 ROM": {
         "primary": "#FFFFFF",
         "secondary": "#A1A1A1",
         "tertiary": "#444444",
         "surface": "#000000",
         "accent": "#ff2c76"
+    },
+    "Aberration": {
+        "primary": "#d8544f",
+        "secondary": "#efa44d",
+        "tertiary": "#6b6e9c",
+        "surface": "#2b2d3b",
+        "accent": "#8e5f95"
+    },
+    "Lo-Fi 90s Lighter": {
+        "primary": "#f9c54e",
+        "secondary": "#e76e50",
+        "tertiary": "#f4a462",
+        "surface": "#274754",
+        "accent": "#2a9d90"
     }
-    ```
-3. Change the HEX values for each property to create your custom color scheme. HEX values must be in the standard 6 character format `#RRGGBB`
-4. Close/Reopen 240-MP, go to settings and change `Color Scheme` to `Custom`
-    - If you don't see the custom option check that your file is in the correct location, is named correctly and is formated correctly.
+}
+```
