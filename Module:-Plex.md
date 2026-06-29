@@ -4,6 +4,8 @@ Allows you to view content from any servers and libraries associated with your a
 
 Built using Plex's public API: https://developer.plex.tv/pms/
 
+Contributors: [anthonycaccese](https://github.com/anthonycaccese/), [tmcleroy](https://github.com/tmcleroy), [Biduleman](https://github.com/Biduleman)
+
 ## Video Overview
 
 [![Watch on Youtube](https://github.com/user-attachments/assets/0396026f-1893-4273-9830-3417c1a0eb5f)](https://www.youtube.com/watch?v=r-gylGDoELY&t=293s)
