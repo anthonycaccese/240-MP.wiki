@@ -1,5 +1,7 @@
 Allows you to browse and view video content from a local or mounted directory.
 
+Contributors: [anthonycaccese](https://github.com/anthonycaccese/), [danhunsaker](https://github.com/danhunsaker/)
+
 ## Video Overview
 
 [![Watch on Youtube](https://github.com/user-attachments/assets/48e26812-3d92-407d-9dd1-270dcc39c67a)](https://www.youtube.com/watch?v=r-gylGDoELY&t=42s)
