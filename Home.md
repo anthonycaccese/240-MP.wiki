@@ -2,7 +2,7 @@
 
 ***
 
-240-MP is a retro VCR style frontend to play local media or content from a local plex library on Raspberry Pi (preferably hooked up to a CRT TV).  It's built to work in conjuction with MPV which will be installed (or updated) as a dependency during install.
+240-MP is a retro VCR style frontend to play video content from purpose built [modules](#modules) on Raspberry Pi (preferably hooked up to a CRT TV).  It's built to work in conjunction with MPV which will be installed (or updated) as a dependency during install.
 
 ### Install
 
