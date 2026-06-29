@@ -1,5 +1,7 @@
 Allows you choose a video and audio track to loop forever (or until you choose to stop it).  It's essentially a CRT version of Samsung's Art mode or screensaver from any Smart TV or set top box.  The main differences being... you can add your own media to playback, its free and it works on a CRT 😊
 
+Contributors: [anthonycaccese](https://github.com/anthonycaccese/)
+
 <img src="https://github.com/user-attachments/assets/78750089-7867-4241-8fe9-8da767492f52" />
 
 ## Current Features
