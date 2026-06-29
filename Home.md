@@ -12,6 +12,7 @@
 ### Modules
 
 - [[Ambient:Mode | Module: Ambient Mode]]
+- [[Jellyfin | Module: Jellyfin]]
 - [[Local Files | Module: Local Files]]
 - [[Plex | Module: Plex]]
 
