@@ -1,4 +1,4 @@
-Allows you to browse and view video content from a local or mounted directory.
+Allows you to browse and view video and image content from a local or mounted directory.
 
 Contributors: [anthonycaccese](https://github.com/anthonycaccese/), [danhunsaker](https://github.com/danhunsaker/)
 
@@ -13,13 +13,15 @@ Contributors: [anthonycaccese](https://github.com/anthonycaccese/), [danhunsaker
 - M3U playlist directory creation
 
 **Playback (through MPV)**
-- Supported file types: "mp4", "mkv", "avi", "mov", "m4v", "webm", "wmv", "flv", "f4v", "mpg", "mpeg", "vob"
+- Supported video file types: `"mp4", "mkv", "avi", "mov", "m4v", "webm", "wmv", "flv", "f4v", "mpg", "mpeg", "vob"`
+- Supported image file types: `"jpg", "jpeg", "png", "gif", "webp", "bmp", "tif", "tiff"`
 - Playlist support using m3u and m3u8 files
 - Loop playback support
 - Shuffle playback support
 - Progress save and resume
 - Switch audio/subtitle tracks during playback
 - Custom MPV OSC/OSD designed for CRT usage
+- Subtitle preferences (auto subtitle and preferred language)
 
 ## Settings
 
@@ -30,6 +32,9 @@ Contributors: [anthonycaccese](https://github.com/anthonycaccese/), [danhunsaker
 | Loop Playback | On/Off | Defines if playback should loop or not |
 | Shuffle Playback | On/Off | Defines if playback should shuffle its items or not.  When this is turned on Resume Playback will not activate for playlists. |
 | Resume Playback | Ask/Always/Never | 'Ask' will present you with an option to restart playback or resume, 'Always' will resume without asking and 'Never' will restart playback from the beginning without asking |
+| Auto Show Subtitles | On/Off/Forced Only | Sets your preference for subtitle display when starting playback.  On means if a subtitle is available then it will be set to display be default (based on your language preference).  Forced only means it will attempt to find a subtitle track with a forced flag based on your language preference and if not default to off.  Off will default to off =).  All options still allow you toggle during playback. |
+| Subtitle Language | [Language] | Sets your preferred language for subtitles and works in conjunction with the `Auto Show Subtitles` setting |
+| Image Duration | 5/10/30/60 | Sets the length of time that an image will be displayed for during playback (in seconds) |
 
 ## Adding content
 
@@ -47,7 +52,47 @@ Folder browsing is supported as well so feel free to organize your files in the 
 
 ### Playlists
 
-Local Files also supports .m3u/.m3u8 playlists and you can use them to create playlists for things like a season of a given TV Show.  Combined with the `Resume Playback` setting, playlists can allow you to keep track of where you are in a given list of videos.
+Local Files also supports .m3u/.m3u8 playlists and you can use them to create playlists for things like a season of a given TV Show.  Combined with the `Resume Playback` setting, playlists can allow you to keep track of where you are in a given list of items.
+
+Playlists can also mix videos and images together (example use case: https://github.com/anthonycaccese/240-MP/issues/50)
+
+Here is a working example that I use on my RPi right now to show how they can be structured:
+
+Contents of `!Play All.m3u`
+```
+01x01 - The Ringer.mkv
+01x02 - Cold Spells.mkv
+01x03 - The Knight.mkv
+01x04 - Kiss 'n Tell.mkv
+01x05 - Sing for the Unicorn.mkv
+01x06 - That Sinking Feeling.mkv
+01x07 - Doppelganger.mkv
+01x08 - Underworld Connections.mkv
+01x09 - Stinging a Stinger.mkv
+01x10 - Hitch in the Works.mkv
+01x11 - Fairies in the Spring.mkv
+01x12 - The Missing Link.mkv
+01x13 - The Moblins Are Revolting.mkv
+```
+
+And that file sits in the same folder as the files it references like this:
+```
+LOZ (1989)\
+├─ !Play All.m3u
+├─ 01x01 - The Ringer.mkv 
+├─ 01x02 - Cold Spells.mkv
+├─ 01x03 - The Knight.mkv
+├─ 01x04 - Kiss 'n Tell.mkv
+├─ 01x05 - Sing for the Unicorn.mkv
+├─ 01x06 - That Sinking Feeling.mkv
+├─ 01x07 - Doppelganger.mkv
+├─ 01x08 - Underworld Connections.mkv
+├─ 01x09 - Stinging a Stinger.mkv
+├─ 01x10 - Hitch in the Works.mkv
+├─ 01x11 - Fairies in the Spring.mkv
+├─ 01x12 - The Missing Link.mkv
+└─ 01x13 - The Moblins Are Revolting.mkv
+```
 
 ### How to use a remote share for your media directory
 
