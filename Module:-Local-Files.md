@@ -56,6 +56,8 @@ Local Files also supports .m3u/.m3u8 playlists and you can use them to create pl
 
 Playlists can also mix videos and images together (example use case: https://github.com/anthonycaccese/240-MP/issues/50)
 
+When creating a playlist make sure your line endings are LF.
+
 Here is a working example that I use on my RPi right now to show how they can be structured:
 
 Contents of `!Play All.m3u`
