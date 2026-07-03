@@ -1,10 +1,11 @@
-The YouTube module browses channels you list yourself and plays videos through mpv — no account or sign-in needed. 
+The YouTube module browses channels you list yourself and plays videos through mpv.  No account or sign-in is needed. 
 
 Two things are required to use it:
 
 1. **Install yt-dlp** (mpv uses it to resolve YouTube URLs at playback time):
    - Raspberry Pi: `sudo apt install yt-dlp`
    - macOS: `brew install yt-dlp`
+
 2. **Create `youtube_subscriptions.txt`** in the 240-MP data directory:
    - Raspberry Pi: `~/.local/share/240-MP/youtube_subscriptions.txt`
    - macOS: `~/Library/Application Support/240-MP/youtube_subscriptions.txt`
