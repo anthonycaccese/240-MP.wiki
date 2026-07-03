@@ -14,7 +14,8 @@ Two things are required to use it:
    ```
    # my channels
    UC-2YHgc363EdcusLIBbgxzg
-   UC-86w3Ym3OjgyrJPQkEGOdA
+   UCgRaK4A7yi4ZELCLUjdP_pg
+   UC3IYhdamzjvEJ9CwkQa4RAw
    ```
 
    A channel's ID is in the URL of its channel page (`youtube.com/channel/<ID>`). If the page shows a `@handle` URL instead, view page source and search for `"channelId"`, or use any handle-to-ID lookup tool.
