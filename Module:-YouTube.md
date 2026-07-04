@@ -2,7 +2,7 @@ Allows you to browse and watch the latest videos from a curated list of YouTube 
 
 Contributors: [anthonycaccese](https://github.com/anthonycaccese/)
 
-## Current Features
+## Features
 
 **Browse**
 
@@ -30,25 +30,25 @@ Contributors: [anthonycaccese](https://github.com/anthonycaccese/)
 | Delete Watch Later | -- | Removes your Watch Later list from `youtube_watch_later.json` |
 | Delete History | -- | Removes your Watch History from `youtube_history.json` |
 
-## Set up
+## To Enable
 
-Two things are required to use it:
+1. Make sure the latest version of yt-dlp is installed (mpv requires this to resolve YouTube URLs at playback time):
+    - On Raspberry Pi: `sudo apt install yt-dlp`
+    - On macOS: `brew install yt-dlp`
+2. Create a `youtube_subscriptions.txt` file in the 240-MP data directory
+    - On Raspberry Pi: `~/.local/share/240-MP/youtube_subscriptions.txt`
+    - On macOS: `~/Library/Application Support/240-MP/youtube_subscriptions.txt`
+3. And add the channel ID's you'd like to be able to view (one channel ID per line) into that file. 
+    - Blank lines and lines starting with `#` are ignored
+    - Example:
+    ```
+    UC-2YHgc363EdcusLIBbgxzg
+    UCgRaK4A7yi4ZELCLUjdP_pg
+    UC3IYhdamzjvEJ9CwkQa4RAw
+    ```
+4. Then go to `Settings > YouTube` and set `Enabled` to `On`
 
-1. **Install yt-dlp** (mpv uses it to resolve YouTube URLs at playback time):
-   - Raspberry Pi: `sudo apt install yt-dlp`
-   - macOS: `brew install yt-dlp`
+## Creating `youtube_subscriptions.txt`
 
-2. **Create `youtube_subscriptions.txt`** in the 240-MP data directory:
-   - Raspberry Pi: `~/.local/share/240-MP/youtube_subscriptions.txt`
-   - macOS: `~/Library/Application Support/240-MP/youtube_subscriptions.txt`
-
-   Add one channel ID per line. Blank lines and lines starting with `#` are ignored:
-
-   ```
-   # my channels
-   UC-2YHgc363EdcusLIBbgxzg
-   UCgRaK4A7yi4ZELCLUjdP_pg
-   UC3IYhdamzjvEJ9CwkQa4RAw
-   ```
-
-   A channel's ID is in the URL of its channel page (`youtube.com/channel/<ID>`). If the page shows a `@handle` URL instead, view page source and search for `"channelId"`, or use any handle-to-ID lookup tool.
+A channel's ID is in the URL of its channel page (`youtube.com/channel/<ID>`). 
+If the page shows a `@handle` URL instead, view page source and search for `"channelId"`, or use any handle-to-ID lookup tool.
