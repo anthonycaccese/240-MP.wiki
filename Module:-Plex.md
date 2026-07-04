@@ -10,11 +10,7 @@ Contributors: [anthonycaccese](https://github.com/anthonycaccese/), [tmcleroy](h
 
 [![Watch on Youtube](https://github.com/user-attachments/assets/0396026f-1893-4273-9830-3417c1a0eb5f)](https://www.youtube.com/watch?v=r-gylGDoELY&t=293s)
 
-## To Enable
-
-Go to `Settings > Plex` and set `Enabled` to `On`
-
-## Current Features
+## Features
 
 **Browse & Discover**
 - Supports Movie, TV Show and Other Video Library types (Music and Photo are not currently supported)
@@ -54,6 +50,10 @@ Go to `Settings > Plex` and set `Enabled` to `On`
 | Auto Play Next Episode | On/Off | Defaults to off, if turned on it will auto play the next episode from a given season until the end of a season |
 | Sign Out | -- | Signs you out of plex and deauthorizes 240-MP from your account.  When you open the Plex module you will be presented with Pin Auth again. |
 
+## To Enable
+
+Go to `Settings > Plex` and set `Enabled` to `On`
+
 ## Authentication Model
 
 The Auth method implements Plex's JWT Authentication documented here: https://developer.plex.tv/pms/#section/API-Info/Authenticating-with-Plex
@@ -83,8 +83,3 @@ It's also worth noting the JWT token has a limited lifetime and refreshes on a r
 - Don't share or copy the plex_auth.json file anywhere.
 - Remember that SD card backups/images contain the token too — if you image or clone your card to troubleshoot or hand it off, treat that image as if it contains your Plex login.
 - If you lose access to your Pi for any reason, de-authorize 240-MP from Plex's authorized device list.
-
-## Future Ideas
-
-- Music Library support
-- Optimized Version playback
