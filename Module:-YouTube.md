@@ -74,9 +74,9 @@ If you'd like to use the same channel list that you have on your youtube account
     - I usually use `send download link via email` and `export once`
 8. You'll get an email shortly with the file to download and in that export you'll get a `subscriptions.csv` file
 9. Copy the IDs from the **first column** of the CSV into `youtube_subscriptions.txt` and save it. 
-    - If you copied it by accident, please be sure to remove the header row called "Channel Id".
+    - Please be sure to remove the header row called "Channel Id" if you copied it by accident
 10. When you open the YouTube module it will now have the same channels as your main YouTube account.
-    - If you get any errors check that you only copied the first column of IDs from the google takeout `subscriptions.csv` export and that the `youtube_subscriptions.txt` is named correctly and in the correct location (see details above)
+    - If you get any errors check that you only copied the first column of IDs from the google takeout `subscriptions.csv` export, that the `youtube_subscriptions.txt` is named correctly and its in the correct location (see details above)
 
 ### Option 2: URL or page source 
 
