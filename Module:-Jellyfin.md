@@ -6,11 +6,7 @@ Built using Jellyfin's public API: https://api.jellyfin.org/
 
 Contributors: [RP2](https://github.com/RP2), [anthonycaccese](https://github.com/anthonycaccese/), [danhunsaker](https://github.com/danhunsaker/)
 
-## To Enable
-
-Go to `Settings > Jellyfin` and set `Enabled` to `On`
-
-## Current Features
+## Features
 
 > [!NOTE]
 > Only supports single server and single user for this initial pass (supports quickconnect auth for user)
@@ -39,8 +35,6 @@ Go to `Settings > Jellyfin` and set `Enabled` to `On`
 | Auto Play Next Episode | On/Off | Defaults to off, if turned on it will auto play the next episode from a given season until the end of a season |
 | Sign Out | -- | Signs you out of Jellyfin and deauthorizes 240-MP from your connected server.  When you open the Jellyfin module you will be asked to connect to a server again. |
 
-## Future Ideas
+## To Enable
 
-- Music Library support
-- Multi user (via quick connect)
-- Multi server
+Go to `Settings > Jellyfin` and set `Enabled` to `On`
