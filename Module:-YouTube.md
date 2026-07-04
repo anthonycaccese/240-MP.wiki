@@ -85,4 +85,4 @@ However if the URL shows an `@handle` URL instead then you can view page source 
 
 ## Playback Errors
 
-If you get an error when trying to playback a video its typically resolved by updating YT-DL to the latest version.  Simply run the commands listed in Step 1 from the Enable section above again. 
+If you get an error when trying to playback a video its typically resolved by updating YT-DL to the latest version.  Simply run the commands listed in Step 1 from the [To Enable](#to-enable) section again. 
