@@ -52,7 +52,33 @@ Contributors: [anthonycaccese](https://github.com/anthonycaccese/)
     ```
 4. Then go to `Settings > YouTube` and set `Enabled` to `On`
 
-## Creating `youtube_subscriptions.txt`
+## Adding Channels
 
-A channel's ID is in the URL of its channel page (`youtube.com/channel/<ID>`). 
-If the page shows a `@handle` URL instead, view page source and search for `"channelId"`, or use any handle-to-ID lookup tool.
+There are a few ways to get the IDs for the channels you'd like to add to `youtube_subscriptions.txt`
+
+### Option 1: Google Takeout
+
+If you'd like to use the same channel list that you have on your youtube account then you can use google takeout to generate an export of those IDs that can just be copied into `youtube_subscriptions.txt`
+
+**Steps**
+1. Go to takeout.google.com (while signed in to your account)
+2. Under `Create a new export > Select data to include` first press the `Deselect All` button
+    - We're doing this to make this export focused only on your YouTube channel list
+    - You should see 0 of X selected above the button after you press it (where X matches the total number of services you have)
+3. Scroll down until you see `YouTube and YouTube Music` and check the box for it
+4. Click on the button that says `All YouTube data included` to open a modal and then press the `Deselect All` button at the top of the modal
+5. Scroll down until you see `Subscriptions`, check that checkbox and then press the `Ok` button to close the modal
+    - The `All YouTube data included` button should have changed to say `1 type selected`.
+6. Press the `Next Step` button to go to the "Choose file type, frequency & destination" step
+7. Choose how you'd prefer to get the export, the frequency you'd like and then press the `Create export` button
+    - I usually use `send download link via email` and `export once`
+8. You'll get an email shortly with the file to download and in that export you'll get a `subscriptions.csv` file
+9. Copy the IDs from the **first column** of the CSV into `youtube_subscriptions.txt` and save it. 
+    - If you copied it by accident, please be sure to remove the header row called "Channel Id".
+10. When you open the YouTube module it will now have the same channels as your main YouTube account.
+    - If you get any errors check that you only copied the first column of IDs from the google takeout `subscriptions.csv` export and that the `youtube_subscriptions.txt` is named correctly and in the correct location (see details above)
+
+### Option 2: URL or page source 
+
+Often you can find the ID of a channel directly in its URL in the format `youtube.com/channel/<ID>`
+However if the URL shows an `@handle` URL instead then you can view page source and search for `"channelId"`
