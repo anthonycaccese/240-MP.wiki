@@ -6,7 +6,7 @@ Contributors: [anthonycaccese](https://github.com/anthonycaccese/), [danhunsaker
 
 [![Watch on Youtube](https://github.com/user-attachments/assets/48e26812-3d92-407d-9dd1-270dcc39c67a)](https://www.youtube.com/watch?v=r-gylGDoELY&t=42s)
 
-## Current Features
+## Features
 
 **Browse**
 - Folder browsing (including symlinks)
@@ -162,7 +162,3 @@ Here are the steps:
 On a Raspberry Pi OS Lite I've had great success using a tool called [pi-usb-automount](https://github.com/fasteddy516/pi-usb-automount)
 
 Just follow the install instructions in their Readme and you'll be good to go.  Drives will be mounted under `/media` (it handles both hot-plugging and mount on boot).  Then you can use the media directory browser in 240-MP settings to point to your connected drive.
-
-## Future Ideas
-
-- Music/Audio playback support
