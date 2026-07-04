@@ -4,7 +4,7 @@ Contributors: [anthonycaccese](https://github.com/anthonycaccese/)
 
 <img src="https://github.com/user-attachments/assets/78750089-7867-4241-8fe9-8da767492f52" />
 
-## Current Features
+## Features
 
 **Playback (through MPV)**
 - Supported video file types: "mp4", "mkv", "avi", "mov", "m4v", "webm", "wmv", "flv", "f4v", "mpg", "mpeg", "vob"
