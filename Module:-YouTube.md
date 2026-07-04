@@ -13,7 +13,7 @@ Contributors: [anthonycaccese](https://github.com/anthonycaccese/)
 - View Watch History: Displays a list of recently watch videos via the module. This is local to 240-MP (on device only), not associated to any account and the list can be cleared in settings at any time.
 - Choose if Shorts are displayed while browsing (default is `On` / can be toggled in `Settings > YouTube`)
 
-### Playback
+**Playback**
 
 - Playback is handled via mpv + yt-dl (please keep yt-dl to reduce the chance of errors)
 - Resume Playback: Resume from your last playback position or restart from the beginning
