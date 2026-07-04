@@ -19,6 +19,10 @@ Contributors: [anthonycaccese](https://github.com/anthonycaccese/)
 | Enabled | On/Off | Sets if the Local Files module should display in the main module list when you start 240-MP. |
 | Media Directory | Default or User Selected | Allows you to choose where the Local Files module will look for content |
 
+## To Enable
+
+Go to `Settings > Ambient:Mode` and set `Enabled` to `On`
+
 ## Adding content
 
 Ambient:Mode will display and allow you to play any of its supported file types as long as they exist in the ambient mode media directory.
