@@ -15,7 +15,7 @@ Contributors: [anthonycaccese](https://github.com/anthonycaccese/)
 
 **Playback**
 
-- Playback is handled via mpv + yt-dl (please keep yt-dl to reduce the chance of errors)
+- Playback is handled via mpv + yt-dl (please keep yt-dl up to date to reduce the chance of errors)
 - Resume Playback: Resume from your last playback position or restart from the beginning
 - Set Playback Resolution: 480p (default and good for the RaspberryPi), 720p and 1080p
 
@@ -82,3 +82,7 @@ If you'd like to use the same channel list that you have on your youtube account
 
 Often you can find the ID of a channel directly in its URL in the format `youtube.com/channel/<ID>`
 However if the URL shows an `@handle` URL instead then you can view page source and search for `"channelId"`
+
+## Playback Errors
+
+If you get an error when trying to playback a video its typically resolved by updating YT-DL to the latest version.  Simply run the commands listed in Step 1 from the Enable section above again. 
