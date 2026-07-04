@@ -15,5 +15,6 @@
 - [[Jellyfin | Module: Jellyfin]]
 - [[Local Files | Module: Local Files]]
 - [[Plex | Module: Plex]]
+- [[YouTube | Module: YouTube]]
 
 ### [[Hardware Testing | Hardware Testing]]
