@@ -2,7 +2,9 @@ Allows you choose a video and audio track to loop forever (or until you choose t
 
 Contributors: [anthonycaccese](https://github.com/anthonycaccese/)
 
-<img src="https://github.com/user-attachments/assets/78750089-7867-4241-8fe9-8da767492f52" />
+## Video Overview
+
+[![Watch on Youtube](https://github.com/user-attachments/assets/2a464553-13e6-4742-80b3-7d2e4386b158)](https://youtu.be/S2hOar34miI?si=YgkcLGUAXMcG5r6g&t=633)
 
 ## Features
 
