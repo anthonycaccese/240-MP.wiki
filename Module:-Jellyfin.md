@@ -6,6 +6,10 @@ Built using Jellyfin's public API: https://api.jellyfin.org/
 
 Contributors: [RP2](https://github.com/RP2), [anthonycaccese](https://github.com/anthonycaccese/), [danhunsaker](https://github.com/danhunsaker/)
 
+## Video Overview
+
+[![Watch on Youtube](https://github.com/user-attachments/assets/24215029-a3fb-4a61-92ea-a65eb6ced5a0)](https://youtu.be/S2hOar34miI?si=Q0ljEh2CzHWhyeAE&t=21)
+
 ## Features
 
 > [!NOTE]
