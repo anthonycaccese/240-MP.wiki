@@ -2,6 +2,10 @@ Allows you to browse and watch the latest videos from a curated list of YouTube 
 
 Contributors: [anthonycaccese](https://github.com/anthonycaccese/)
 
+## Video Overview
+
+[![Watch on Youtube](https://github.com/user-attachments/assets/be0b3722-ac0a-41b9-8de5-826d6c1774e1)](https://youtu.be/S2hOar34miI?si=vdVxMBXUFno4dIQm&t=171)
+
 ## Features
 
 **Browse**
