@@ -87,6 +87,34 @@ If you'd like to use the same channel list that you have on your youtube account
 Often you can find the ID of a channel directly in its URL in the format `youtube.com/channel/<ID>`
 However if the URL shows an `@handle` URL instead then you can view page source and search for `"channelId"`
 
+## Adding Playlists
+
+As of the [v2026.07.08](https://github.com/anthonycaccese/240-MP/discussions/105) release the module now supports supplying a set of playlist URLs which you can use to pull in playlists that are directly managed on YouTube
+
+It works with public and unlisted playlists only (private playlists require auth which this module does not support)
+
+**Steps**
+1) Create a file called `youtube_playlists.txt` and place it in the 240-MP data directory
+    - On Raspberry Pi: `~/.local/share/240-MP/youtube_playlists.txt`
+    - On macOS: `~/Library/Application Support/240-MP/youtube_playlists.txt`
+2) In that file add any public/unlisted playlist URLs or direct IDs (one per line) that you'd like to be able to browse in 240-MP
+    - the file will accept either URLs or Direct IDs so please feel free to use the format you prefer
+    - you can also supply an optional name for how the playlist will be called when displayed in 240-MP by adding `[Your custom name |` before the playlist URL/ID
+    - an example file:
+    ```
+    TechDweeb - Dusty Game Society | PLKhoWffbfVnbX0kBv4U4TnbUGSPAr3eCP
+    https://www.youtube.com/playlist?list=PLScCWE7AP_PUIOOSwRF_e5jR6e2rLwLoF
+    RGC - Essential Videos | https://www.youtube.com/playlist?list=PL1_8CMUErfdvHh8BDapT3L1-5C0fLNAQe
+    ```
+3) Save that file and reload 240-MP you should see a new `Playlist` entry in the main list when you open the YouTube module
+
+**Important Notes**
+- This leverages yt-dlp's `--flat-playlist` option to poll for playlist metadata which enables the return of "more items" (see notes below) than the traditional RSS cap of 15 that exists on YouTubes RSS feeds for playlists
+- That said it has some limitations to keep in mind
+    - Because its a poll it can take a bit more time than parsing an already existing RSS feed.  This basically means that when you open the playlist menu just expect to sit for a bit longer while the playlists you've listed are parsed.  There is a cache in place for 15 mins so it won't occur on every open
+    - Regarding the "more items" and why that doesn't say "all items"... I had to put a cap of 500 in place to prevent crashing for things like infinite auto generated playlists.  in practice my guess is that limit should be more than enough but if its not... its just what we'll need to accept for this implementation.  We're running YouTube on a CRT without auth so this is pretty awesome already =)
+- the module is also updated to look for either a subscriptions or a playlist file now so you can have one or the other or both and it will work 
+
 ## Playback Errors
 
 If you get an error when trying to playback a video its typically resolved by updating YT-DL to the latest version.  Simply run the commands listed in Step 1 from the [To Enable](#to-enable) section again. 
