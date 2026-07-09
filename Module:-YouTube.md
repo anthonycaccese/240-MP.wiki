@@ -13,6 +13,7 @@ Contributors: [anthonycaccese](https://github.com/anthonycaccese/)
 - Lists videos via YouTube RSS feeds from your curated list of channels
 - Subscriptions View: Browse the latest videos from all of your curated channels in a reverse chronological list
 - Channels View: Select a channel to view its latest videos
+- Playlists: Browse a list of curated playlists that you manage on YouTube 
 - Save to Watch Later: Save videos to watch later. This is local to 240-MP (on device only), not associated to any account and the list can be cleared in settings at any time.
 - View Watch History: Displays a list of recently watch videos via the module. This is local to 240-MP (on device only), not associated to any account and the list can be cleared in settings at any time.
 - Choose if Shorts are displayed while browsing (default is `On` / can be toggled in `Settings > YouTube`)
