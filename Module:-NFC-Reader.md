@@ -4,6 +4,16 @@ Allows you to use an PC/SC compatible NFC reader to watch videos associated to N
 
 We've tested with the `ACS ACR122U` NFC reader specifically.  If you are using a different reader that is also PC/SC compatible but it isn't recognized please let us know.
 
+## Settings
+
+| Option | Values | Info |
+| --- | --- | --- |
+| Enabled | On/Off | Sets if the module should display in the main module list when you start 240-MP. |
+| Resume Playback | Ask/Always/Never | 'Ask' will present you with an option to restart playback or resume, 'Always' will resume without asking and 'Never' will restart playback from the beginning without asking |
+| YouTube Video Resolution | 480p (Default), 720p, 1080p | Set the resolution of the video to request from YouTube for playback.  I recommend to keep this on 480p for the Raspberry Pi on a CRT for best performance |
+| Auto Show Subtitles | On/Off/Forced Only | Sets your preference for subtitle display when starting playback.  On means if a subtitle is available then it will be set to display be default (based on your language preference).  Forced only means it will attempt to find a subtitle track with a forced flag based on your language preference and if not default to off.  Off will default to off =).  All options still allow you toggle during playback. |
+| Subtitle Language | [Language] | Sets your preferred language for subtitles and works in conjunction with the `Auto Show Subtitles` setting |
+
 ## To Enable
 
 1. Connect a PC/SC compatible NFC Reader (we use and recommend the `ACS ACR122U` reader)
