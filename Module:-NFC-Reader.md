@@ -1,8 +1,8 @@
-_DRAFT_
-
 Allows you to use an PC/SC compatible NFC reader to watch videos associated to NFC Cards/Tags.
 
 We've tested with the `ACS ACR122U` NFC reader specifically.  If you are using a different reader that is also PC/SC compatible but it isn't recognized please let us know.
+
+Contributors: [jmcerrejon](https://github.com/jmcerrejon), [anthonycaccese](https://github.com/anthonycaccese/)
 
 ## Settings
 
@@ -19,10 +19,14 @@ We've tested with the `ACS ACR122U` NFC reader specifically.  If you are using a
 1. Connect a PC/SC compatible NFC Reader (we use and recommend the `ACS ACR122U` reader)
 2. Make sure the necessary drivers are installed
     - On Raspberry Pi:
-        - Run the following script from the project root to install the necessary drivers
+        - Download this script: [setup-nfc-reader.sh](https://github.com/anthonycaccese/240-MP/raw/refs/heads/main/scripts/setup-nfc-reader.sh) (right click > "save link as")
+        - Place it on your Raspberry Pi in your user folder (it can be placed anywhere just as long is its run by the user that will be starting 240-MP)
+        - Run it via
             ```
-            sudo ./scripts/setup-nfc-reader.sh`
+            sudo setup-nfc-reader.sh
             ```
+        - This will set up the needed drivers on Raspberry Pi, you should see your reader is detected when it completes
+        - You can delete the setup-nfc-reader.sh script from your Pi after its successful
     - On macOS:
         - The PC/SC drivers are included by default on MacOS so plugging in a compatible NFC reader should just work
 3. Create a `nfc_mapping.json` file in the 240-MP data directory
