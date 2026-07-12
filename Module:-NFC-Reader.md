@@ -23,7 +23,7 @@ Contributors: [jmcerrejon](https://github.com/jmcerrejon), [anthonycaccese](http
         - Place it on your Raspberry Pi in your user folder (it can be placed anywhere just as long is its run by the user that will be starting 240-MP)
         - Run it via
             ```
-            sudo ./setup-nfc-reader.sh
+            bash setup-nfc-reader.sh
             ```
         - This will set up the needed drivers on Raspberry Pi, you should see your reader is detected when it completes
         - You can delete the setup-nfc-reader.sh script from your Pi after its successful
