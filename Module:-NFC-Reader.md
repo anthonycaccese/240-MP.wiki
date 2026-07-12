@@ -48,3 +48,13 @@ Contributors: [jmcerrejon](https://github.com/jmcerrejon), [anthonycaccese](http
 5. Then go to `Settings > NFC Reader` and set `Enabled` to `On`
 6. Open NFC Reader from the module list
 7. Present a mapped card to start playback
+
+## YouTube URL support
+
+Make sure the latest version of yt-dlp is installed (mpv requires this to resolve YouTube URLs at playback time):
+- On Raspberry Pi:
+    - run the following (this will install the latest direct from yt-dlp and place it directly in your path)
+        ```
+        sudo wget https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp -O /usr/local/bin/yt-dlp && sudo chmod a+rx /usr/local/bin/yt-dlp
+        ```
+- On macOS: `brew install yt-dlp`
