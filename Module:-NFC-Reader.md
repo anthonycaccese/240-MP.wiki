@@ -29,22 +29,22 @@ Contributors: [jmcerrejon](https://github.com/jmcerrejon), [anthonycaccese](http
         - You can delete the setup-nfc-reader.sh script from your Pi after its successful
     - On macOS:
         - The PC/SC drivers are included by default on MacOS so plugging in a compatible NFC reader should just work
-3. Create a `nfc_mapping.json` file in the 240-MP data directory
-    - On Raspberry Pi: `~/.local/share/240-MP/nfc_mapping.json`
-    - On macOS: `~/Library/Application Support/240-MP/nfc_mapping.json`
-4. And add any card UIDs and video paths you'd like to use into that file.
+3. Create a .txt file for each card/tag you'd like to map inside the `/nfc_tags/` directory located in 240-MP's data directory
+    - On Raspberry Pi: `~/.local/share/240-MP/nfc_tags/`
+    - On macOS: `~/Library/Application Support/240-MP/nfc_tags/`
+4. For each .txt file you add
+    - The filename will be used as the `Title` of the card in the UI
+    - The first line of the .txt file should be the `ID` of the Card you'd like to map
+    - The second line of the .txt file should be the `Path` of the video you'd like to play
     - Example:
-        ```json
-        {
-            "7A:12:D0:3D": {
-                "path": "/full-path-to-your-video-files/RoboCop (1987).mp4",
-                "title": "Robocop (1987)"
-            }
-        }
+        Contact (1997) Trailer.txt
         ```
-    - Mapping values can be absolute paths, relative paths, direct media URLs, or YouTube page URLs (YouTube playback requires `yt-dlp` to be installed).
-    - The "title" property is optional, if its added it will be displayed in the UI as the title of the card
+        04:23:58:DF:3F:02:89
+        https://www.youtube.com/watch?v=SRoj3jK37Vc
+        ```
+    - Paths can be absolute, relative, direct media URLs, or YouTube page URLs (YouTube playback requires `yt-dlp` to be installed).
     - Relative paths are resolved from the app/data roots at runtime.
+    - If you tap an un-mapped card it will create a starting .txt for you in the same directory so you can simply change it's filename and add a video path the second line (the card ID will already be added on the first line for you)
 5. Then go to `Settings > NFC Reader` and set `Enabled` to `On`
 6. Open NFC Reader from the module list
 7. Present a mapped card to start playback
