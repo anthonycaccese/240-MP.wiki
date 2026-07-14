@@ -256,6 +256,8 @@ If you have a working configuration that you don't see listed here, please add t
 
 * **Video Playback:** Up to 4K HEVC
 * #### CRT TV Output
+    > Note: The Pi 5 can sometimes report its composite raster inconsistently (sometimes a narrow `704×432` instead of the standard `720×480i`), which will render mpv playback as horizontally squished.  If this happens on your Pi 5 then one option to solve for it is to add a `-monitorpixelaspect=0.82` to your `mpv.conf` file (pixel_aspect = (4/3) / (704/432) = 0.82)
+
     * **Method 1:** Composite via a custom soldered RCA port ([details](https://www.hackster.io/simon-vavpotic/raspberry-pi-5-how-to-make-composite-video-output-ab0ac3))
         * Target Resolution: 480i/576i
         * Cable Used: Composite cable for video + USB adapter for audio
