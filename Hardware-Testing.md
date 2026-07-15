@@ -224,6 +224,7 @@ If you have a working configuration that you don't see listed here, please add t
             dtoverlay=w1-gpio
             ```
 * #### Modern TV Output
+    > Note: If you using a 4K TV and find that 1080p video content is stuttering then please try adding `drm-mode=1920x1080@60` to your `mpv.conf` file.  That will tell mpv to keep its video output at 1920x1080 and rely on your TV's built in methods to scale it up to 4k which should reduce the load enough on your Pi to smooth out playback.
     * **Method 1:** HDMI Cable via the HDMI Port
         * Target Resolution: up to 4K
         * Cable Used: Standard HDMI Cable
