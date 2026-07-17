@@ -1,6 +1,6 @@
 Allows you to use an PC/SC compatible NFC reader to watch videos associated to NFC Cards/Tags.
 
-We've tested with the `ACS ACR122U` NFC reader specifically.  If you are using a different reader that is also PC/SC compatible but it isn't recognized please let us know.
+We've tested with the `ACS ACR122U` NFC reader specifically.  If you are using a reader that is PC/SC compatible but isn't recognized, please let us know.
 
 Contributors: [jmcerrejon](https://github.com/jmcerrejon), [anthonycaccese](https://github.com/anthonycaccese/)
 
@@ -62,6 +62,6 @@ Make sure the latest version of yt-dlp is installed (mpv requires this to resolv
 - On macOS: `brew install yt-dlp`
 
 ## Additional Notes
-- The `ACS ACR122U` reader is what we built and tested with: https://www.amazon.com/dp/B07KRKPWYC
+- This is the `ACS ACR122U` reader we built and tested with: https://www.amazon.com/dp/B07KRKPWYC
 - Here is a 3D printed sleeve I made for that same reader: https://makerworld.com/en/models/3062671-acs-acr122u-sleeve
 - If you would like to print labels for your NFC cards, I've had good luck with using 2"x3" sized labels ([Avery Template 5619](https://www.avery.com/templates/5619) is a good model to work from)
