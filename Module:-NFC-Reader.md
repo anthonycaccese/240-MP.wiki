@@ -4,6 +4,8 @@ We've tested with the `ACS ACR122U` NFC reader specifically.  If you are using a
 
 Contributors: [jmcerrejon](https://github.com/jmcerrejon), [anthonycaccese](https://github.com/anthonycaccese/)
 
+<img src="https://github.com/user-attachments/assets/6461b6a7-cfcf-4caf-818e-3061ef9862f9" />
+
 ## Settings
 
 | Option | Values | Info |
