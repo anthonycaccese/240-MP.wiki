@@ -58,3 +58,8 @@ Make sure the latest version of yt-dlp is installed (mpv requires this to resolv
         sudo wget https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp -O /usr/local/bin/yt-dlp && sudo chmod a+rx /usr/local/bin/yt-dlp
         ```
 - On macOS: `brew install yt-dlp`
+
+## Additional Notes
+- The `ACS ACR122U` reader is what we built and tested with: https://www.amazon.com/dp/B07KRKPWYC
+- Here is a 3D printed sleeve I made for that same reader: https://makerworld.com/en/models/3062671-acs-acr122u-sleeve
+- If you would like to print labels for your NFC cards, I've had good luck with using 2"x3" sized labels ([Avery Template 5619](https://www.avery.com/templates/5619) is a good model to work from)
