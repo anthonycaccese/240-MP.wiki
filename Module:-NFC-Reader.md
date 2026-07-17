@@ -1,10 +1,18 @@
 Allows you to use an PC/SC compatible NFC reader to watch videos associated to NFC Cards/Tags.
 
-We've tested with the `ACS ACR122U` NFC reader specifically.  If you are using a reader that is PC/SC compatible but isn't recognized, please let us know.
+We've tested with the `ACS ACR122U` NFC reader specifically.  If you have a reader that is PC/SC compatible but it isn't being recognized, please let us know.
 
 Contributors: [jmcerrejon](https://github.com/jmcerrejon), [anthonycaccese](https://github.com/anthonycaccese/)
 
 <img src="https://github.com/user-attachments/assets/6461b6a7-cfcf-4caf-818e-3061ef9862f9" />
+
+## Features
+
+- Start video playback via NFC cards
+- Maps cards to videos via per-card text files in an nfc_tags data directory. The filename is the display title, line 1 the card UID and line 2 the video path or URL
+- Path supports relative or absolute paths along with remote URLs and YouTube video/playlist URLs
+- Resume playback supports playlist position as well as timecode so you can create "boxset" cards that contain a reference to a playlist for things like a full season of a given show or a YouTube playlist.
+- Tapping an unknown card will auto-create a stub tag file for it; simply rename that generated file and add a path to map the card
 
 ## Settings
 
