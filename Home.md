@@ -12,8 +12,10 @@
 ### Modules
 
 - [[Ambient:Mode | Module: Ambient Mode]]
+- [[Emby | Module: Emby]]
 - [[Jellyfin | Module: Jellyfin]]
 - [[Local Files | Module: Local Files]]
+- [[NFC Reader | Module: NFC Reader]]
 - [[Plex | Module: Plex]]
 - [[YouTube | Module: YouTube]]
 
