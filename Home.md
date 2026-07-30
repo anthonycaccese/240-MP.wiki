@@ -17,6 +17,7 @@
 - [[Local Files | Module: Local Files]]
 - [[NFC Reader | Module: NFC Reader]]
 - [[Plex | Module: Plex]]
+- [[Weather | Module: Weather]]
 - [[YouTube | Module: YouTube]]
 
 ### [[Hardware Testing | Hardware Testing]]
