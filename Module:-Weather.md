@@ -27,3 +27,23 @@ Contributors: [anthonycaccese](https://github.com/anthonycaccese/)
 | Hours Format | 24-Hour/12-Hour | -- |
 
 ## To Enable
+
+1. Create a `weather_locations.txt` file in the 240-MP data directory
+    - On RaspberryPi/SteamOS/Linux: `~/.local/share/240-MP/weather_locations.txt`
+    - On macOS: `~/Library/Application Support/240-MP/weather_locations.txt`
+3. And add the locations you'd like to view forecasts for (one location per line) into that file.
+    - The first line will act as your primary location and is what will be used to display current conditions and extended (3-day) forecast.  This is the only required line.
+    - If you would like to view forecasts for additional locations you can add up 6 additional (one per line).  They will display on the `Other Locations` screen in the module
+    - Lines starting with `#` are ignored
+    - To set a location you can provide a Lat/Lon (recommended) or just a name
+    - Example:
+    ```
+    40.756211, -73.923964, New York
+    Seattle, WA, USA
+    Toronto, Canada
+    London, England
+    Paris, France
+    Stockholm, Sweden
+    Tokyo, Japan
+    ```
+4. Then go to `Settings > Weather` and set `Enabled` to `On`
