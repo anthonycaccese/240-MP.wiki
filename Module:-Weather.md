@@ -14,7 +14,7 @@ Contributors: [anthonycaccese](https://github.com/anthonycaccese/)
 - For your main location it displays Current Conditions and Extended (3-day forecast)
 - Can display forecast data for 6 additional locations
 - Supports background music, US/Metric Units and 12-hour/24-hour time display
-- Remote/Keyboard navigation support (`Left/Right` moves through screens, `Enter` pauses/unpauses rotation, `Down` mutes/unmutes background music)
+- Supports Remote/Keyboard: `[Left/Right]` moves through screens, `[Enter]` pauses/unpauses screen rotation, `[Down]` mutes/unmutes background music, `[ESC/Back]` exits the module)
 
 ## Settings
 
