@@ -31,7 +31,7 @@ Contributors: [anthonycaccese](https://github.com/anthonycaccese/)
 1. Create a `weather_locations.txt` file in the 240-MP data directory
     - On RaspberryPi/SteamOS/Linux: `~/.local/share/240-MP/weather_locations.txt`
     - On macOS: `~/Library/Application Support/240-MP/weather_locations.txt`
-3. And add the locations you'd like to view forecasts for (one location per line) into that file.
+2. And add the locations you'd like to view forecasts for (one location per line) into that file.
     - The first line will act as your primary location and is what will be used to display current conditions and extended (3-day) forecast.  This is the only required line.
     - If you would like to view forecasts for additional locations you can add up 6 additional (one per line).  They will display on the `Other Locations` screen in the module
     - Lines starting with `#` are ignored
@@ -46,4 +46,31 @@ Contributors: [anthonycaccese](https://github.com/anthonycaccese/)
     Stockholm, Sweden
     Tokyo, Japan
     ```
-4. Then go to `Settings > Weather` and set `Enabled` to `On`
+3. Then go to `Settings > Weather` and set `Enabled` to `On`
+
+## Background Music
+
+The module has background music on by default and will shuffle a set of songs from the [Weatherscan - Complete Collection](https://archive.org/details/weatherscancompletecollection) on archive.org
+
+You can mute background music at any time by pressing the down button on your remote/keyboard
+
+You can also customize the background music with your own tracks:
+
+1) create a `weather_music.txt` file in the 240-MP data directory
+    - On RaspberryPi/SteamOS/Linux: `~/.local/share/240-MP/weather_locations.txt`
+    - On macOS: `~/Library/Application Support/240-MP/weather_locations.txt`
+2) And add the music tracks/playlists you'd like to use as background music (one per line) into that file.
+    - Each line can be a relative path to a music file/playlist, an absolute path to the same thing, or a remote URL
+    - Lines starting with `#` are ignored
+    - at start up all lines from this file will be picked up and shuffled for playback as background music
+    - Example:
+    ```
+    # relative path from 240-MP's config directory
+    ambient/HUM - You'd Prefer an Astronaut.m3u
+    # absolute path
+    /Users/anthony/Documents/Mountaintop/Scenes/Ocean/audio.m4a
+    # youtube audio track
+    https://www.youtube.com/watch?v=jJAEy-fvVIs
+    # youtube playlist
+    https://www.youtube.com/playlist?list=PLLEnbi5KRv6aQ4k_isTi5DurcM8qxmca2
+    ```
