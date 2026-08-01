@@ -29,9 +29,9 @@ Contributors: [anthonycaccese](https://github.com/anthonycaccese/)
 
 ## To Enable
 
-1. Create a `weather_locations.txt` file in the 240-MP data directory
-    - On RaspberryPi/SteamOS/Linux: `~/.local/share/240-MP/weather_locations.txt`
-    - On macOS: `~/Library/Application Support/240-MP/weather_locations.txt`
+1. Create a `weather_location.txt` file in the 240-MP data directory
+    - On RaspberryPi/SteamOS/Linux: `~/.local/share/240-MP/weather_location.txt`
+    - On macOS: `~/Library/Application Support/240-MP/weather_location.txt`
 2. And add the locations you'd like to view forecasts for (one location per line) into that file.
     - The first line will act as your primary location and is what will be used to display current conditions and extended (3-day) forecast.  This is the only required line.
     - If you would like to view forecasts for additional locations you can add up 6 additional (one per line).  They will display on the `Other Locations` screen in the module
