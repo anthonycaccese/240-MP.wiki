@@ -4,7 +4,7 @@ Allows you to view content from a connected server and the libraries associated 
 
 Built using Emby's public API: https://swagger.emby.media/?staticview=true
 
-Contributors: [freemchr](https://github.com/freemchr), [anthonycaccese](https://github.com/anthonycaccese/)
+Contributors: [freemchr](https://github.com/freemchr)
 
 ## Features
 
