@@ -19,6 +19,7 @@ Contributors: [jmcerrejon](https://github.com/jmcerrejon), [anthonycaccese](http
 | Option | Values | Info |
 | --- | --- | --- |
 | Enabled | On/Off | Sets if the module should display in the main module list when you start 240-MP. |
+| Tags Directory | Default or User Selected | Allows you to choose where the module will look for tag mapping files |
 | Resume Playback | Ask/Always/Never | 'Ask' will present you with an option to restart playback or resume, 'Always' will resume without asking and 'Never' will restart playback from the beginning without asking |
 | YouTube Video Resolution | 480p (Default), 720p, 1080p | Set the resolution of the video to request from YouTube for playback.  I recommend to keep this on 480p for the Raspberry Pi on a CRT for best performance |
 | Auto Show Subtitles | On/Off/Forced Only | Sets your preference for subtitle display when starting playback.  On means if a subtitle is available then it will be set to display be default (based on your language preference).  Forced only means it will attempt to find a subtitle track with a forced flag based on your language preference and if not default to off.  Off will default to off =).  All options still allow you toggle during playback. |
@@ -43,7 +44,7 @@ Contributors: [jmcerrejon](https://github.com/jmcerrejon), [anthonycaccese](http
             ```
 3. Create a .txt file for each card/tag you'd like to map inside the `/nfc_tags/` directory located in 240-MP's data directory
     - Where:
-        - On Raspberry Pi: `~/.local/share/240-MP/nfc_tags/`
+        - On Raspberry Pi / SteamOS: `~/.local/share/240-MP/nfc_tags/`
         - On macOS: `~/Library/Application Support/240-MP/nfc_tags/`
     - Note: When you tap an un-mapped card with the module active... it will create a starting .txt for you in the same directory so you can simply change it's filename and add a video path the second line (the card ID will already be added on the first line for you).  So if you'd like to wait until the module is running you can do this step later.
     - For each .txt file you add:
