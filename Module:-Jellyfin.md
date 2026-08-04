@@ -4,7 +4,7 @@ Allows you to view content from a connected server and it's libraries associated
 
 Built using Jellyfin's public API: https://api.jellyfin.org/
 
-Contributors: [RP2](https://github.com/RP2), [anthonycaccese](https://github.com/anthonycaccese/), [danhunsaker](https://github.com/danhunsaker/)
+Contributors: [RP2](https://github.com/RP2), [ToTheXtreme64](https://github.com/ToTheXtreme64)
 
 ## Video Overview
 
