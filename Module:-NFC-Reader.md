@@ -1,6 +1,6 @@
 Allows you to use an PC/SC compatible NFC reader to watch videos associated to NFC Cards/Tags.
 
-We've tested with the `ACS ACR122U` NFC reader specifically.  If you have a reader that is PC/SC compatible but it isn't being recognized, please let us know.
+We've tested with both `PN532 USB` and `ACS ACR122U` NFC readers specifically.  If you have a reader that is PC/SC compatible but it isn't being recognized, please let us know.
 
 Contributors: [jmcerrejon](https://github.com/jmcerrejon), [anthonycaccese](https://github.com/anthonycaccese/)
 
@@ -26,19 +26,21 @@ Contributors: [jmcerrejon](https://github.com/jmcerrejon), [anthonycaccese](http
 
 ## To Enable
 
-1. Connect a PC/SC compatible NFC Reader (we use and recommend the `ACS ACR122U` reader)
+1. Connect a compatible NFC Reader (we use and recommend `PN532 USB` or `ACS ACR122U` reader variants)
 2. Make sure the necessary drivers are installed
     - On Raspberry Pi:
-        - Download this script: [setup-nfc-reader.sh](https://github.com/anthonycaccese/240-MP/raw/refs/heads/main/scripts/setup-nfc-reader.sh) (right click > "save link as")
-        - Place it on your Raspberry Pi in your user folder (it can be placed anywhere just as long is its run by the user that will be starting 240-MP)
-        - Run it via
+        - Run the nfc reader set up script via:
             ```
-            bash setup-nfc-reader.sh
-            ```
+            bash <(curl -fsSL https://github.com/anthonycaccese/240-mp/releases/latest/download/setup-nfc-reader.sh)
+            ``` 
         - This will set up the needed drivers on Raspberry Pi, you should see your reader is detected when it completes
-        - You can delete the setup-nfc-reader.sh script from your Pi after its successful
     - On macOS:
         - The PC/SC drivers are included by default on MacOS so plugging in a compatible NFC reader should just work
+    - On SteamOS:
+        - PN532 USB readers work out of the box typically.  however if you find your PN532 reader is not connecting then run the nfc reader setup script via: 
+            ```
+            bash <(curl -fsSL https://github.com/anthonycaccese/240-mp/releases/latest/download/setup-nfc-reader.sh)
+            ```
 3. Create a .txt file for each card/tag you'd like to map inside the `/nfc_tags/` directory located in 240-MP's data directory
     - Where:
         - On Raspberry Pi: `~/.local/share/240-MP/nfc_tags/`
@@ -68,8 +70,10 @@ Make sure the latest version of yt-dlp is installed (mpv requires this to resolv
         sudo wget https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp -O /usr/local/bin/yt-dlp && sudo chmod a+rx /usr/local/bin/yt-dlp
         ```
 - On macOS: `brew install yt-dlp`
+- On SteamOS: follow [these steps](https://github.com/anthonycaccese/240-MP/blob/main/INSTALL.md#youtube-yt-dlp)
 
 ## Additional Notes
+- This is the `PN532 USB` reader we built and tested with: https://www.amazon.com/dp/B0DKTK9VS9
 - This is the `ACS ACR122U` reader we built and tested with: https://www.amazon.com/dp/B07KRKPWYC
-- Here is a 3D printed sleeve I made for that same reader: https://makerworld.com/en/models/3062671-acs-acr122u-sleeve
+- Here is a 3D printed sleeve I made for that `ACS ACR122U` reader: https://makerworld.com/en/models/3062671-acs-acr122u-sleeve
 - If you would like to print labels for your NFC cards, I've had good luck with using 2"x3" sized labels ([Avery Template 5619](https://www.avery.com/templates/5619) is a good model to work from)
