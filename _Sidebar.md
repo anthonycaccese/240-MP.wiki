@@ -16,7 +16,7 @@ Modules
 
 Hardware 
 
-- [[Raspberry Pi 3 | Raspberry Pi 3#raspberry-pi-3b]]
+- [[Raspberry Pi 3 | Hardware-Testing#raspberry-pi-3b]]
 - Raspberry Pi 4
 - Raspberry Pi 5
 - Steam Deck
