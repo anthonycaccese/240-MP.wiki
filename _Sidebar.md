@@ -1,9 +1,9 @@
-### Install
+Install
 
 - [On a Raspberry Pi](https://github.com/anthonycaccese/240-MP/blob/main/INSTALL.md#on-a-raspberry-pi)
 - [On macOS (ARM)](https://github.com/anthonycaccese/240-MP/blob/main/INSTALL.md#on-macos-arm)
 
-### Modules
+Modules
 
 - [[Ambient:Mode | Module: Ambient Mode]]
 - [[Emby | Module: Emby]]
@@ -14,4 +14,9 @@
 - [[Weather | Module: Weather]]
 - [[YouTube | Module: YouTube]]
 
-### [[Hardware Testing | Hardware Testing]]
+Hardware 
+
+- [[Raspberry Pi 3 | Raspberry Pi 3#raspberry-pi-3b]]
+- Raspberry Pi 4
+- Raspberry Pi 5
+- Steam Deck
