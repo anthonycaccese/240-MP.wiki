@@ -13,6 +13,7 @@ Contributors: [anthonycaccese](https://github.com/anthonycaccese/), [plyrthn](ht
 - Supported audio file types: "mp3", "wav", "flac", "m4a", "ogg", "aac"
 - Playlist support using m3u and m3u8 files for audio tracks (allows you to define a playlist of music to play over any video you choose)
 - Loops playback until you stop it
+- Shuffle options for both video and audio tracks (just press left on the row) to allow you randomly play through any audio and video tracks you have in the media directory
 
 ## Settings
 
@@ -20,6 +21,7 @@ Contributors: [anthonycaccese](https://github.com/anthonycaccese/), [plyrthn](ht
 | --- | --- | --- |
 | Enabled | On/Off | Sets if the Local Files module should display in the main module list when you start 240-MP. |
 | Media Directory | Default or User Selected | Allows you to choose where the Local Files module will look for content |
+| Auto-launch Playback | Off/On | With this set to `On` and `Start on Module` in settings set to `Ambient Mode`, when you start 240-MP it will launch Ambient Mode directly and start shuffling through your media automatically |
 
 ## To Enable
 
@@ -32,7 +34,7 @@ Ambient:Mode will display and allow you to play any of its supported file types 
 ### Media Directory
 
 The default media directory is located at:
-- RaspberryPi: `~/.local/share/240-MP/ambient`
+- RaspberryPi/SteamOS: `~/.local/share/240-MP/ambient`
 - MacOS: `~/Library/Application Support/240-MP/ambient`
 
 And you can change that to any directory you like (a different local folder, usb, remote share, etc...) through the `Media Directory` option in settings.
