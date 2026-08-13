@@ -8,6 +8,7 @@
 
 - [On a Raspberry Pi](https://github.com/anthonycaccese/240-MP/blob/main/INSTALL.md#on-a-raspberry-pi)
 - [On macOS (ARM)](https://github.com/anthonycaccese/240-MP/blob/main/INSTALL.md#on-macos-arm)
+- [On SteamOS / Linux x86_64)](https://github.com/anthonycaccese/240-MP/blob/main/INSTALL.md#on-steamos--linux-x86_64)
 
 ### Modules
 
@@ -20,4 +21,12 @@
 - [[Weather | Module: Weather]]
 - [[YouTube | Module: YouTube]]
 
-### [[Hardware Testing | Hardware Testing]]
+### Playback
+
+- [[MPV | MPV]]
+
+### Hardware Testing
+
+- [[Raspberry Pi 3 | Hardware-Testing#raspberry-pi-3b]]
+- [[Raspberry Pi 4 | Hardware-Testing#raspberry-pi-4b]]
+- [[Raspberry Pi 5 | Hardware-Testing#raspberry-pi-5]]
