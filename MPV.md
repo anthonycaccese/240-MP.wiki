@@ -1,4 +1,4 @@
-240-MP utilizes [MPV](https://mpv.io/) for all of its video playback use cases.  I am very grateful to the MPV team for creating a simple, extensible and cross platform media player, thank you.
+240-MP utilizes [MPV](https://mpv.io/) for all of its video playback and I am very grateful to the MPV team for creating a simple, extensible and cross platform media player, thank you.
 
 ## Setup 
 
