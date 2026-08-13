@@ -132,3 +132,17 @@ To run a script automatically when 240-MP starts you can do the following:
 2. `Settings > Start On Module`: set it to `Scripts`
 
 With those 2 settings, your selected script will run right after 240-MP starts.  If your script has an error and fails, then every time 240-MP starts it will run straight back into that error.  Please test your script before hand and know what you are doing before you set this.
+
+## Stopping a script
+
+240-MP deliberately doesn't monitor your scripts so if you're using this module you're assumed to know how your scripts work and have tested them to make sure they run without error. 
+
+That said, it's worth knowing some ways out of a failing or stuck script just in case.
+
+- Console Mode
+    - **Press Back once.** 240-MP will ask the script to quit, and kills it if it's still running 3 seconds later.
+    - **(Raspberry Pi only)** If Back does nothing then `ssh` in and run `pkill -TERM 240mp` (or `sudo systemctl restart 240mp`)
+- Takeover Mode
+    - I deliberately don't have an escape hatch for takeover scripts because in most cases a launched application requires ownership of the keyboard/remote/gamepad and I didn't want 240-MP inputs to step on that (imagine opening something like RetroArch and pressing the A button in a game and it closes because thats also the mapped back button for 240-MP)
+    - On MacOS and Linux with Desktop the takeover handoff just opens a new window over 240-MP so you should be able to simply close the new window to get back to 240-MP
+    - On Raspberry Pi without a desktop env you'll likely need to reboot or pkill the takeover application to get things sorted.  That said if the script is set as `Auto-Run On Startup` and it errors out then `ssh` in and set `Auto-Run On Startup` (or the app's `START ON MODULE`) back to `None` in `config.json`, then restart. Worst case, put the SD card in another machine and edit the same file.
