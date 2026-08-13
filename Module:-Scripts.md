@@ -89,15 +89,15 @@ This mode is good for scripts that end up drawing their own full-screen interfac
 
 The actual screen takeover functions differently depending on the system:
 
-- **Raspberry Pi OS with no desktop**: 240-MP genuinely hands the screen over and then takes it back when the script exits
-- **macOS, Steam Deck, or Linux with a desktop**: the script you launch simply opens its window in front of 240-MP
+- **Raspberry Pi OS with no desktop**: 240-MP hands control of the screen over and then takes it back when the script exits
+- **macOS, Steam Deck, or Linux with a desktop**: the script you launch will simply open its window over 240-MP
 
 Details:
 
-- When a script has the screen, 240-MP shows a black card naming the script and indicates that its "Running...". That card stays on screen until the script draws something of its own so a takeover script that produces no visuals will simply show this screen with its name on it until it completes running.
-- When a script exits cleanly, 240-MP returns to the list by itself. If it fails, the view stays so you can read the exit code and any output.
+- When a takeover script runs, 240-MP shows a screen with the name of the script and an indicator that its "Running...". That screen stays on screen until the script draws something of its own over it (a takeover script that produces no visuals will simply show this screen with its name on it until it completes running).
+- When a script exits cleanly, 240-MP will return to the script list. If it fails, the view will stay open so you can read the exit code and any output.
 - Ideally write your script to run in the foreground using `wait = pgroup` (the default). If your script starts something in the background and exits immediately then 240-MP will wait for everything it started to finish before taking the screen back (this was done so you won't get the display pulled out from under a program that's still running). Set `wait = child` if you deliberately want to leave something running in the background.
-- `tty = yes` is only for a script that is both a takeover and reads typed input from a terminal. Most scripts hopefully won't need this but I added it as an option just in case.
+- [Raspberry Pi OS with no desktop] `tty = yes` is only for a script that is both a takeover and needs typed input from a terminal. Most scripts hopefully won't need this but I added it as an option just in case.
     - Virtual consoles are `root:tty` mode `0620` (group **write** only), so handing one to a script as its controlling terminal will need read/write access. I don't include this by default because it would affect every console for the sake of an uncommon setting.
     - So if this is something you need you can run:
       ```bash
@@ -120,7 +120,7 @@ The working directory is the script's own folder, so relative paths next to your
 
 ## Favorites
 
-A script marked `favorite = yes` will appear as a row on the main module list after 240-MPs native modules. Picking it runs it straight away and returns you to the main menu once it completes.
+A script marked as `favorite = yes` will appear as a row on the main module list after 240-MP's built-in modules. Selecting it will run it straight away and will return you to the main module list once it completes.
 
 The quickest way to set a favorite is to highlight a script in the list and press `[Right]` on your controller. You'll see `*` added to the row to indicate its set as a favorite. Press `[Right]` again to unfavorite it.
 
@@ -131,7 +131,7 @@ To run a script automatically when 240-MP starts you can do the following:
 1. `Settings > Scripts > Auto-Run On Startup`: select the script you want to run
 2. `Settings > Start On Module`: set it to `Scripts`
 
-With those 2 settings, your selected script will run right after 240-MP starts.  If your script has an error and fails, then every time 240-MP starts it will run straight back into that error.  Please test your script before hand and know what you are doing before you set this.
+With those 2 settings, your selected script will run right after 240-MP starts.  If your script has an error and fails, then every time 240-MP starts it will run straight back into that error so please test your script before hand and know what you are doing before you set this.
 
 ## Stopping a script
 
@@ -140,9 +140,9 @@ With those 2 settings, your selected script will run right after 240-MP starts. 
 That said, it's worth knowing some ways out of a failing or stuck script just in case.
 
 - Console Mode
-    - **Press Back once.** 240-MP will ask the script to quit, and kills it if it's still running 3 seconds later.
+    - **Press Back once.** 240-MP will ask the script to quit, and will stop it if it's still running 3 seconds later.
     - **(Raspberry Pi only)** If Back does nothing then `ssh` in and run `pkill -TERM 240mp` (or `sudo systemctl restart 240mp`)
 - Takeover Mode
-    - I deliberately don't have an escape hatch for takeover scripts because in most cases a launched application requires ownership of the keyboard/remote/gamepad and I didn't want 240-MP inputs to step on that (imagine opening something like RetroArch and pressing the A button in a game and it closes because thats also the mapped back button for 240-MP)
+    - I deliberately don't have an escape hatch for takeover scripts because in most cases a launched application will also require ownership of input (keyboard, gamepad, controller) and I didn't want 240-MP to step on that.  Imagine opening something like RetroArch and pressing the A button in a game and having it close because the A button is also the mapped back button for 240-MP =)
     - On MacOS and Linux with Desktop the takeover handoff just opens a new window over 240-MP so you should be able to simply close the new window to get back to 240-MP
-    - On Raspberry Pi without a desktop env you'll likely need to reboot or pkill the takeover application to get things sorted.  That said if the script is set as `Auto-Run On Startup` and it errors out then `ssh` in and set `Auto-Run On Startup` (or the app's `START ON MODULE`) back to `None` in `config.json`, then restart. Worst case, put the SD card in another machine and edit the same file.
+    - On Raspberry Pi without a desktop env you'll likely need to reboot or pkill the takeover application to get things sorted.  That said if the script is set as `Auto-Run On Startup` and it errors out then you can `ssh` in and set `Auto-Run On Startup` (or the app's `START ON MODULE`) back to `None` in `config.json`, then `sudo reboot`.  In the worst case, open the SD card in another machine and edit the file directly that way.
