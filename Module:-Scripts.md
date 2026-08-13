@@ -97,7 +97,15 @@ Details:
 - When a script has the screen, 240-MP shows a black card naming the script and indicates that its "Running...". That card stays on screen until the script draws something of its own so a takeover script that produces no visuals will simply show this screen with its name on it until it completes running.
 - When a script exits cleanly, 240-MP returns to the list by itself. If it fails, the view stays so you can read the exit code and any output.
 - Ideally write your script to run in the foreground using `wait = pgroup` (the default). If your script starts something in the background and exits immediately then 240-MP will wait for everything it started to finish before taking the screen back (this was done so you won't get the display pulled out from under a program that's still running). Set `wait = child` if you deliberately want to leave something running in the background.
-- `tty = yes` is only for a program that reads typed input from a terminal. Most scripts hopefully won't need this but I added it as an option just in case.
+- `tty = yes` is only for a script that is both a takeover and reads typed input from a terminal. Most scripts hopefully won't need this but I added it as an option just in case.
+    - Virtual consoles are `root:tty` mode `0620` (group **write** only), so handing one to a script as its controlling terminal will need read/write access. I don't include this by default because it would affect every console for the sake of an uncommon setting.
+    - So if this is something you need you can run:
+      ```bash
+      echo 'KERNEL=="tty[0-9]*", GROUP="tty", MODE="0660"' \
+          | sudo tee /etc/udev/rules.d/99-240mp-script-tty.rules
+      sudo udevadm control --reload-rules && sudo reboot
+      ```
+    - But please understand what this does: it makes all virtual consoles readable and writable by the `tty` group. So please don't add it unless you really need it.
 
 Your script is given these environment variables in case you need them:
 
