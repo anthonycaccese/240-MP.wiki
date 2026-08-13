@@ -20,10 +20,10 @@ MPV provides an excellent and in-depth manual on their site here: https://mpv.io
 Their docs include extensive info on the parameters that can be set when running MPV and how you can define them via a user created `mpv.conf` file.  
 
 These customizations are intentionally kept separate from 240-MP for 2 main reasons... 
-1) its much easier for me in the long term to "let MPV be MPV" and not try to keep 240-MP in sync with settings changes directly
+1) its cleaner in the long term to "let MPV be MPV" and not try to keep 240-MP in sync with settings changes directly
 2) the amount of customization is extensive enough where creating a UI for it I think would be overwhelming on a CRT tv 
 
-Plus most of these settings are usually "set once and use globally" as well.  They are settings you'll want to tune for your preferences so my thinking is its easy enough to define them in the standard way that MPV expects (e.g. `mpv.conf`) and that way it keeps the set up between 240-MP and MPV as simple as possible.
+Plus most of these settings are usually "set once and use globally" as well.  And they are settings you'll want to tune for your preferences so my thinking is its easy enough to define them in the standard way that MPV expects (e.g. via `mpv.conf`) and that way it keeps the set up between 240-MP and MPV as simple as possible.
 
 ### Options that *may* be helpful for your set up:
 
