@@ -117,3 +117,9 @@ Your script is given these environment variables in case you need them:
 | `DATA_ROOT` | 240-MP's data directory |
 
 The working directory is the script's own folder, so relative paths next to your script will work.
+
+## Favorites
+
+A script marked `favorite = yes` will appear as a row on the main module list after 240-MPs native modules. Picking it runs it straight away and returns you to the main menu once it completes.
+
+The quickest way to set a favorite is to highlight a script in the list and press `[Right]` on your controller. You'll see `*` added to the row to indicate its set as a favorite. Press `[Right]` again to unfavorite it.
