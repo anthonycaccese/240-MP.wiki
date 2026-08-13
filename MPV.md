@@ -25,9 +25,9 @@ These customizations are intentionally kept separate from 240-MP for 2 main reas
 
 Plus most of these settings are usually "set once and use globally" as well.  They are settings you'll want to tune for your preferences so my thinking is its easy enough to define them in the standard way that MPV expects (e.g. `mpv.conf`) and that way it keeps the set up between 240-MP and MPV as simple as possible.
 
-### Options that **may** be helpful for your set up:
+### Options that *may* be helpful for your set up:
 
-Here are a few parameters that others have found helpful for their set ups.  But please keep in mind that 240-MP is focused on tinkering so its not guaranteed that these will work for your set up and content.  Please experiment and try things directly.
+Here is a subset of parameters that others have found helpful in their set ups.  Please keep in mind though that 240-MP is focused on tinkering and its not guaranteed that these will work for your set up and content.  Please experiment and tune your set up directly while trying options from [MPV's manual](https://mpv.io/manual/stable/).
 
 ```
 # Disable frame blending / interpolation (stops double lines & ghosting)
