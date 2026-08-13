@@ -27,7 +27,11 @@ Plus most of these settings are usually "set once and use globally" as well.  Th
 
 ### Options that *may* be helpful for your set up:
 
-Here is a subset of parameters that others have found helpful in their set ups.  Please keep in mind though that 240-MP is focused on tinkering and its not guaranteed that these will work for your set up and content.  Please experiment and tune your set up directly while trying options from [MPV's manual](https://mpv.io/manual/stable/).
+Below are a subset of parameters that others have found helpful in their set ups.  
+
+Please keep in mind though that 240-MP is focused on tinkering and its not guaranteed that these will work for your set up and content.  
+
+So please experiment and tune your set up directly while trying options from [MPV's manual](https://mpv.io/manual/stable/).
 
 ```
 # Disable frame blending / interpolation (stops double lines & ghosting)
