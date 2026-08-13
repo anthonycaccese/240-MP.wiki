@@ -55,3 +55,26 @@ mode = takeover
 favorite = yes
 confirm = no
 ```
+
+## Modes
+
+Scripts can run in 1 of 2 modes: `Console` or `Takeover`
+
+### Console mode
+
+When a script is run with this mode 240-MP stays on screen and streams its output into a scrolling view. 
+
+It's good for scripts where you want to *see what happened*:
+
+- `yt-dlp -U` to update yt-dlp
+- `sudo apt update && sudo apt full-upgrade -y`
+- `git -C ~/some-project pull`
+- a backup or file-tidying script
+
+Details:
+
+- Output appears live, with stderr included. Progress bars that redraw a line (yt-dlp, curl, apt) update in place rather than filling the screen.
+- Only the last 500 lines are kept so a long-running job can't run away with memory.
+- `[Up/Down]` scrolls the output. By default it follows the newest output unless you scroll up, and resumes following when you scroll back down.
+- When a script finishes, the view stays open showing `EXIT 0` (or the failing exit code) so you can read the tail. 
+- Simply press `[ESC/Back]` to return to the list when you are done.
