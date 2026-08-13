@@ -78,3 +78,32 @@ Details:
 - `[Up/Down]` scrolls the output. By default it follows the newest output unless you scroll up, and resumes following when you scroll back down.
 - When a script finishes, the view stays open showing `EXIT 0` (or the failing exit code) so you can read the tail. 
 - Simply press `[ESC/Back]` to return to the list when you are done.
+
+### Takeover mode
+
+A script run as `mode = takeover` will get the whole display, and 240-MP will come back when it completes running.
+
+This mode is good for scripts that end up drawing their own full-screen interface (e.g. RetroArch, FieldStation42)
+
+The actual screen takeover functions differently depending on the system:
+
+- **Raspberry Pi OS with no desktop**: 240-MP genuinely hands the screen over and then takes it back when the script exits
+- **macOS, Steam Deck, or Linux with a desktop**: the script you launch simply opens its window in front of 240-MP
+
+Details:
+
+- When a script has the screen, 240-MP shows a black card naming the script and indicates that its "Running...". That card stays on screen until the script draws something of its own so a takeover script that produces no visuals will simply show this screen with its name on it until it completes running.
+- When a script exits cleanly, 240-MP returns to the list by itself. If it fails, the view stays so you can read the exit code and any output.
+- Ideally write your script to run in the foreground using `wait = pgroup` (the default). If your script starts something in the background and exits immediately then 240-MP will wait for everything it started to finish before taking the screen back (this was done so you won't get the display pulled out from under a program that's still running). Set `wait = child` if you deliberately want to leave something running in the background.
+- `tty = yes` is only for a program that reads typed input from a terminal. Most scripts hopefully won't need this but I added it as an option just in case.
+
+Your script is given these environment variables in case you need them:
+
+| Variable | Value |
+|---|---|
+| `MP240_MODE` | `console` or `takeover` |
+| `MP240_VT` | the virtual terminal it was given (takeover on a Pi only) |
+| `APP_ROOT` | where 240-MP is installed |
+| `DATA_ROOT` | 240-MP's data directory |
+
+The working directory is the script's own folder, so relative paths next to your script will work.
