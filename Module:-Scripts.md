@@ -12,3 +12,46 @@ Lets you run your own `.sh` scripts from 240-MP, so it can act as a remote-frien
 - Set a script to auto-run when 240-MP starts
 - Add a confirmation prompt per script, for anything you don't want to trigger by accident
 - Provide extra arguments per script through the .txt sidecar file
+
+## To Enable
+
+1. Place your `.sh` files in the scripts directory, the default locations are:
+    - RaspberryPi/SteamOS/Linux: `~/.local/share/240-MP/user_scripts`
+    - macOS: `~/Library/Application Support/240-MP/user_scripts`
+    - To use a different folder you can modify `Settings > Scripts > Scripts Directory`
+2. Go to `Settings > Scripts` and run `Rescan Scripts` to generate sidecar `.txt` files for each of your scripts
+    - These file define the metadata for how each of your scripts should run
+    - You can also manually create these files if you prefer.
+3. Edit each script's sidecar file to give it your preferred name name and choose how it should run (see below)
+4. Go to `Settings > Scripts` and set `Enabled` to `On`
+
+> [!Note]
+> Scripts run as the same user as 240-MP and only `.sh` files are displayed.
+
+## Sidecar `.txt` metadata files (i.e. per-script settings)
+
+Each script gets a sidecar `.txt` file beside it (e.g. `launch-retroarch.sh` → `launch-retroarch.txt`) to hold details about how to run the script and how it should display in 240-MP. Script settings live in these files rather than inside the `.sh` so you won't have to edit a script you didn't write (for example; a FieldStation42 launcher pulled from git).
+
+| Setting | Values | Default | What it does |
+|---|---|---|---|
+| `name` | any text | the filename | The label shown in 240-MP |
+| `mode` | `console` or `takeover` | `console` | See the `Mode` section below for details on each mode |
+| `favorite` | `yes` / `no` | `no` | If `yes` is set it will show the script on the main module list |
+| `confirm` | `yes` / `no` | `no` | Sets if you would like to get a confirmation before running |
+| `args` | any text | empty | Set extra arguments you'd like passed to the script |
+| `wait` | `pgroup` or `child` | `pgroup` | Takeover only, see the Mode section below |
+| `tty` | `yes` / `no` | `no` | Takeover only, see the Mode section below |
+
+- Lines starting with `#` are ignored, and your comments are always preserved
+- `yes/no`, `on/off`, `true/false` and `1/0` all work for the yes/no settings
+- Settings 240-MP doesn't recognise are ignored, so a file written by a newer version will still works
+- Delete the `.txt` file to get a fresh one with defaults and all the options explained in comments
+
+Example: a RetroArch launcher labeled as "Launch RetroArch" and set as a favorite to display on the main module list:
+
+```
+name = Launch RetroArch
+mode = takeover
+favorite = yes
+confirm = no
+```
