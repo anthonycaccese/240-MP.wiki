@@ -123,3 +123,12 @@ The working directory is the script's own folder, so relative paths next to your
 A script marked `favorite = yes` will appear as a row on the main module list after 240-MPs native modules. Picking it runs it straight away and returns you to the main menu once it completes.
 
 The quickest way to set a favorite is to highlight a script in the list and press `[Right]` on your controller. You'll see `*` added to the row to indicate its set as a favorite. Press `[Right]` again to unfavorite it.
+
+## Auto-run at start up
+
+To run a script automatically when 240-MP starts you can do the following:
+
+1. `Settings > Scripts > Auto-Run On Startup`: select the script you want to run
+2. `Settings > Start On Module`: set it to `Scripts`
+
+With those 2 settings, your selected script will run right after 240-MP starts.  If that script has an error and fails, then every time 240-MP starts it will run straight back into it.  Please test your script before hand and know what you are doing before you set this.
