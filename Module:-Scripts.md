@@ -28,7 +28,9 @@ Lets you run your own `.sh` scripts from 240-MP, so it can act as a remote-frien
 > [!Note]
 > Scripts run as the same user as 240-MP and only `.sh` files are displayed.
 
-## Sidecar `.txt` metadata files (i.e. per-script settings)
+## Sidecar metadata files 
+
+*(i.e. per-script settings)*
 
 Each script gets a sidecar `.txt` file beside it (e.g. `launch-retroarch.sh` → `launch-retroarch.txt`) to hold details about how to run the script and how it should display in 240-MP. Script settings live in these files rather than inside the `.sh` so you won't have to edit a script you didn't write (for example; a FieldStation42 launcher pulled from git).
 
