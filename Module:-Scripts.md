@@ -131,4 +131,4 @@ To run a script automatically when 240-MP starts you can do the following:
 1. `Settings > Scripts > Auto-Run On Startup`: select the script you want to run
 2. `Settings > Start On Module`: set it to `Scripts`
 
-With those 2 settings, your selected script will run right after 240-MP starts.  If that script has an error and fails, then every time 240-MP starts it will run straight back into it.  Please test your script before hand and know what you are doing before you set this.
+With those 2 settings, your selected script will run right after 240-MP starts.  If your script has an error and fails, then every time 240-MP starts it will run straight back into that error.  Please test your script before hand and know what you are doing before you set this.
