@@ -15,6 +15,10 @@
 - [[Weather | Module: Weather]]
 - [[YouTube | Module: YouTube]]
 
+### Playback
+
+- [[MPV | MPV]]
+
 ### Hardware Testing
 
 - [[Raspberry Pi 3 | Hardware-Testing#raspberry-pi-3b]]
