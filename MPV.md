@@ -7,7 +7,7 @@
 - On MacOS
     - If you already have MPV installed than 240-MP will find it on your path automatically however if you don't have it installed you can do that by simply running `brew install mpv`
 - On SteamOS/Linux x86_64
-    - The appimage comes bundled with MPV directly so you'll be good to go just by running the appimage
+    - The appimage comes bundled with MPV directly so it runs on immutable distros like SteamOS with no package-install step
 
 Once MPV is installed you can access it directly via terminal with standard MPV commands (e.g. `mpv [filename] [params]`
 
