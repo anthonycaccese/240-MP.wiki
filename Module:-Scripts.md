@@ -20,7 +20,7 @@ Lets you run your own `.sh` scripts from 240-MP, so it can act as a remote-frien
     - macOS: `~/Library/Application Support/240-MP/user_scripts`
     - To use a different folder you can modify `Settings > Scripts > Scripts Directory`
 2. Go to `Settings > Scripts` and run `Rescan Scripts` to generate sidecar `.txt` files for each of your scripts
-    - These file define the metadata for how each of your scripts should run
+    - These files define the metadata for how each of your scripts should run
     - You can also manually create these files if you prefer.
 3. Edit each script's sidecar file to give it your preferred name name and choose how it should run (see below)
 4. Go to `Settings > Scripts` and set `Enabled` to `On`
@@ -46,8 +46,8 @@ Each script gets a sidecar `.txt` file beside it (e.g. `launch-retroarch.sh` →
 
 - Lines starting with `#` are ignored, and your comments are always preserved
 - `yes/no`, `on/off`, `true/false` and `1/0` all work for the yes/no settings
-- Settings 240-MP doesn't recognise are ignored, so a file written by a newer version will still works
-- Delete the `.txt` file to get a fresh one with defaults and all the options explained in comments
+- Settings 240-MP doesn't recognise are ignored, so a file written by a newer version will still work
+- Delete a `.txt` file to generate a fresh one with defaults and all the options explained in comments
 
 Example: a RetroArch launcher labeled as "Launch RetroArch" and set as a favorite to display on the main module list:
 
