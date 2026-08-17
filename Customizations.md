@@ -64,3 +64,24 @@ This structure also allows you to add multiple themes in the same file.  As an e
     }
 }
 ```
+
+---
+
+## Set which display 240-MP launches on
+
+If you have a multi display set up you can set which display 240-MP and playback will occur on.
+
+Steps: 
+
+1. Launch 240-MP, it will report the displays is sees (starting from index 0) in console.  Note the display you want to use.
+2) Open config.json and add `display_index` property with the index you want to use to the app section like this:
+    ```
+    "app": {
+        "color_scheme": "Video 1",
+        "startup_module": "None",
+        "display_index": 1
+    },
+    ```
+3. Close 240-MP and restart it
+
+It's safe to keep this setting in place even if you change your display set up in the future.  If the index you set isn't found 240-MP will simply default back to index 0.
