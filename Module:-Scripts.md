@@ -1,6 +1,3 @@
-> [!NOTE] 
-> This module is a WIP and not in the release version yet
-
 Lets you run your own `.sh` scripts from 240-MP, so it can act as a remote-friendly front end for anything else on the machine. Things like FieldStation42, RetroArch, or everyday maintenance like updating yt-dlp.
 
 ## Features
