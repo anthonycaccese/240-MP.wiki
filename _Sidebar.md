@@ -12,6 +12,7 @@
 - [[Local Files | Module: Local Files]]
 - [[NFC Reader | Module: NFC Reader]]
 - [[Plex | Module: Plex]]
+- [[Scripts | Module: Scripts]]
 - [[Weather | Module: Weather]]
 - [[YouTube | Module: YouTube]]
 
