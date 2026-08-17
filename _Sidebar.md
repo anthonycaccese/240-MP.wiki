@@ -16,9 +16,10 @@
 - [[Weather | Module: Weather]]
 - [[YouTube | Module: YouTube]]
 
-### Playback
+### Configuration
 
 - [[MPV | MPV]]
+- [[Customizations | Customizations]]
 
 ### Hardware Testing
 
