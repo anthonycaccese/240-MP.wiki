@@ -1,0 +1,1 @@
+WIP (reference: https://raspberry.tips/en/raspberrypi-einsteiger/raspberry-pi-syncthing-setup)
