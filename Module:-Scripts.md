@@ -143,3 +143,7 @@ That said, it's worth knowing some ways out of a failing or stuck script just in
     - I deliberately don't have an escape hatch for takeover scripts because in most cases a launched application will also require ownership of input (keyboard, gamepad, controller) and I didn't want 240-MP to step on that.  Imagine opening something like RetroArch and pressing the A button in a game and having it close because the A button is also the mapped back button for 240-MP =)
     - On MacOS and Linux with Desktop the takeover handoff just opens a new window over 240-MP so you should be able to simply close the new window to get back to 240-MP
     - On Raspberry Pi without a desktop env you'll likely need to reboot or pkill the takeover application to get things sorted.  That said if the script is set as `Auto-Run On Startup` and it errors out then you can `ssh` in and set `Auto-Run On Startup` (or the app's `START ON MODULE`) back to `None` in `config.json`, then `sudo reboot`.  In the worst case, open the SD card in another machine and edit the file directly that way.
+
+## Example Scripts
+
+- YT-DLP Install/Update (Cross Platform): https://gist.github.com/anthonycaccese/214020bfbf0abee596d256ecb7efc54f
