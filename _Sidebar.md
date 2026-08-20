@@ -29,7 +29,9 @@
 - [[Raspberry Pi 4 | Hardware-Testing#raspberry-pi-4b]]
 - [[Raspberry Pi 5 | Hardware-Testing#raspberry-pi-5]]
 
-### Additional Info
+### Community
 
-- [Videos](https://www.youtube.com/playlist?list=PLTbKeJmWktFjAWEi6QewphXFWtw9frVUW)
+- [Ask a Question](https://github.com/anthonycaccese/240-MP/discussions/categories/q-a)
+- [Discuss an Idea](https://github.com/anthonycaccese/240-MP/discussions/categories/ideas)
 - [[Cool Projects | Cool-Projects]]
+- [Videos](https://www.youtube.com/playlist?list=PLTbKeJmWktFjAWEi6QewphXFWtw9frVUW)
