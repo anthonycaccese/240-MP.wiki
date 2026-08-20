@@ -1,5 +1,3 @@
-# YT‐DLP
-
 `yt-dlp` is required for YouTube playback in the YouTube module and for YouTube URLs used by the NFC Reader module. It is not bundled with 240-MP because it needs to be updated independently as YouTube changes.
 
 ## Install or update from 240-MP
