@@ -66,7 +66,7 @@ Contributors: [jmcerrejon](https://github.com/jmcerrejon), [anthonycaccese](http
 
 Make sure the latest version of yt-dlp is installed (mpv requires this to resolve YouTube URLs at playback time):
 
-Please read the following wiki page for details on how to set up: [YT-DLP](https://github.com/anthonycaccese/240-MP/wiki/YT%E2%80%90DLP)
+Please read the following wiki page for details on how to set it up: [YT-DLP](https://github.com/anthonycaccese/240-MP/wiki/YT%E2%80%90DLP)
 
 ## Additional Notes
 - This is the `PN532 USB` reader we built and tested with: https://www.amazon.com/dp/B0DKTK9VS9
