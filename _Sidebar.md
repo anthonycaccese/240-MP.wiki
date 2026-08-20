@@ -19,8 +19,8 @@
 ### Configuration
 
 - [[MPV | MPV]]
-- [[YT-DLP | YT-DLP]]
-- [[Settings | Settings]]
+- [[YT‐DLP | YT-DLP]]
+- [[Customizations | Customizations]]
 
 ### Hardware Testing
 
