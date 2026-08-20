@@ -7,16 +7,7 @@
 ## Getting Started
 
 New to 240-MP? Please follow the installation guide for your platform to get up and running:
-
-<table width="100%">
-  <tr>
-    <th>Platform</th>
-    <th>Recommended Hardware</th>
-    <th>Guide</th>
-  </tr>
-</table>
     
-
 | Platform | Recommended Hardware | Guide |
 | :--- | :--- | :--- |
 | **Raspberry Pi** | Pi 3B / 4B / 5 (Composite / CRT) | [Install on Raspberry Pi](https://github.com/anthonycaccese/240-MP/blob/main/INSTALL.md#on-a-raspberry-pi) |
@@ -52,7 +43,7 @@ New to 240-MP? Please follow the installation guide for your platform to get up 
 <tr>
 <td valign="top">
 
-* [[Ambient Mode | Module: Ambient:Mode]]
+* [[Ambient Mode | Module: Ambient Mode]]
 * [[Emby | Module: Emby]]
 * [[Jellyfin | Module: Jellyfin]]
 * [[Local Files | Module: Local Files]]
