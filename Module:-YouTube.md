@@ -38,12 +38,7 @@ Contributors: [anthonycaccese](https://github.com/anthonycaccese/)
 ## To Enable
 
 1. Make sure the latest version of yt-dlp is installed (mpv requires this to resolve YouTube URLs at playback time):
-    - On Raspberry Pi:
-        - first run the following (this will install the latest direct from yt-dlp and place it directly in your path)
-        - `sudo wget https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp -O /usr/local/bin/yt-dlp`
-        - then run
-        - `sudo chmod a+rx /usr/local/bin/yt-dlp`
-    - On macOS: `brew install yt-dlp`
+    - Please read the following wiki page for details on how to set it up: [YT-DLP](https://github.com/anthonycaccese/240-MP/wiki/YT%E2%80%90DLP)
 2. Create a `youtube_subscriptions.txt` file in the 240-MP data directory
     - On Raspberry Pi: `~/.local/share/240-MP/youtube_subscriptions.txt`
     - On macOS: `~/Library/Application Support/240-MP/youtube_subscriptions.txt`
