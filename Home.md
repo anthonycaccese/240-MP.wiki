@@ -1,18 +1,21 @@
-<div align="center">
-
 <img src="https://github.com/user-attachments/assets/73c3e46f-a74a-4d96-9c4f-ae30f28378be" alt="240-MP Banner" />
 
-A lightweight, open-source CRT media player for Raspberry Pi, macOS, and SteamOS.
-
-[Getting Started](#-getting-started) - [Modules](#-directory) - [Videos](#-videos) - [Configuration](#-directory)
-
-</div>
-
 ---
+
+240-MP is a lightweight, open-source media player built for the Raspberry Pi, MacOS and SteamOS and optimized for display on CRT TVs. It's designed around a nostalgic, distraction-free VCR-style interface with support to play video content via purpose built [modules](#modules) such as local files, Plex, Jellyfin, Emby and Youtube.
 
 ## Getting Started
 
 New to 240-MP? Please follow the installation guide for your platform to get up and running:
+
+<table width="100%">
+  <tr>
+    <th>Platform</th>
+    <th>Recommended Hardware</th>
+    <th>Guide</th>
+  </tr>
+</table>
+    
 
 | Platform | Recommended Hardware | Guide |
 | :--- | :--- | :--- |
@@ -22,7 +25,7 @@ New to 240-MP? Please follow the installation guide for your platform to get up 
 
 ## Videos
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" align="center">
       <a href="https://youtu.be/r-gylGDoELY">
@@ -37,21 +40,19 @@ New to 240-MP? Please follow the installation guide for your platform to get up 
   </tr>
 </table>
 
-> [View the full YouTube playlist](https://www.youtube.com/playlist?list=PLTbKeJmWktFjAWEi6QewphXFWtw9frVUW).
+[View the full YouTube playlist](https://www.youtube.com/playlist?list=PLTbKeJmWktFjAWEi6QewphXFWtw9frVUW)
 
 ## Directory
 
 <table>
 <tr>
-<th width="50%">Modules & Media Sources</th>
-<th width="50%">Configuration & Setup</th>
+<th width="50%">Modules</th>
+<th width="50%">Configuration</th>
 </tr>
 <tr>
 <td valign="top">
 
-Explore modules to stream and manage your retro media setup:
-
-* [[Ambient Mode | Ambient:Mode]]
+* [[Ambient Mode | Module: Ambient:Mode]]
 * [[Emby | Module: Emby]]
 * [[Jellyfin | Module: Jellyfin]]
 * [[Local Files | Module: Local Files]]
@@ -64,23 +65,19 @@ Explore modules to stream and manage your retro media setup:
 </td>
 <td valign="top">
 
-Fine-tune your playback engine and sync settings:
-
-* [[MPV Configuration | MPV]]
-* [YT‐DLP Integration](https://github.com/anthonycaccese/240-MP/wiki/YT%E2%80%90DLP)
+* [[MPV | MPV]]
+* [YT‐DLP](https://github.com/anthonycaccese/240-MP/wiki/YT%E2%80%90DLP)
 * [[Customizations | Customizations]]
-* [[Syncthing Setup | Syncthing]]
+* [[Syncthing | Syncthing]]
 
 </td>
 </tr>
 <tr>
-<th>Hardware Testing & Notes</th>
-<th>Community & Showcase</th>
+<th>Hardware</th>
+<th>Community</th>
 </tr>
 <tr>
 <td valign="top">
-
-Performance benchmarks and display output notes:
 
 * [[Raspberry Pi 3B | Hardware-Testing#raspberry-pi-3b]]
 * [[Raspberry Pi 4B | Hardware-Testing#raspberry-pi-4b]]
@@ -89,10 +86,9 @@ Performance benchmarks and display output notes:
 </td>
 <td valign="top">
 
-Inspiration and builds from the community:
-
-* [[Cool Projects & CRT Setups | Cool-Projects]]
-* [Report an Issue / Request Feature](https://github.com/anthonycaccese/240-MP/issues)
+* [Ask a Question](https://github.com/anthonycaccese/240-MP/discussions/categories/q-a)
+* [Discuss an Ideas](https://github.com/anthonycaccese/240-MP/discussions/categories/ideas)
+* [[Cool Projects | Cool-Projects]]
 
 </td>
 </tr>
