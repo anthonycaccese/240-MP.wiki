@@ -22,7 +22,7 @@
 - [YT‐DLP](https://github.com/anthonycaccese/240-MP/wiki/YT%E2%80%90DLP)
 - [[Customizations | Customizations]]
 
-### Hardware Testing
+### Hardware
 
 - [[Raspberry Pi 3 | Hardware-Testing#raspberry-pi-3b]]
 - [[Raspberry Pi 4 | Hardware-Testing#raspberry-pi-4b]]
