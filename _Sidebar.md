@@ -19,7 +19,7 @@
 ### Configuration
 
 - [[MPV | MPV]]
-- [[YT‐DLP | YT%E2%80%90DLP]]
+- [YT‐DLP](https://github.com/anthonycaccese/240-MP/wiki/YT%E2%80%90DLP)
 - [[Customizations | Customizations]]
 
 ### Hardware Testing
