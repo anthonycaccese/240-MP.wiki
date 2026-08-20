@@ -113,4 +113,4 @@ It works with public and unlisted playlists only (private playlists require auth
 
 ## Playback Errors
 
-If you get an error when trying to playback a video its can sometimes be resolved by updating YT-DL to the latest version.  Please see the following section of the wiki for details: [YT-DLP - Investigating a `PLAYBACK FAILED` message](https://github.com/anthonycaccese/240-MP/wiki/YT%E2%80%90DLP#investigating-a-playback-failed-message)
+If you get an error when trying to playback a video its can sometimes be resolved by updating YT-DL to the latest version.  If that doesn't resolve it for you then please see the following section of the wiki for other options to try: [YT-DLP - Investigating a PLAYBACK FAILED message](https://github.com/anthonycaccese/240-MP/wiki/YT%E2%80%90DLP#investigating-a-playback-failed-message)
