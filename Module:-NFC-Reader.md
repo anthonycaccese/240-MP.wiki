@@ -65,13 +65,8 @@ Contributors: [jmcerrejon](https://github.com/jmcerrejon), [anthonycaccese](http
 ## YouTube URL support
 
 Make sure the latest version of yt-dlp is installed (mpv requires this to resolve YouTube URLs at playback time):
-- On Raspberry Pi:
-    - run the following (this will install the latest direct from yt-dlp and place it directly in your path)
-        ```
-        sudo wget https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp -O /usr/local/bin/yt-dlp && sudo chmod a+rx /usr/local/bin/yt-dlp
-        ```
-- On macOS: `brew install yt-dlp`
-- On SteamOS: follow [these steps](https://github.com/anthonycaccese/240-MP/blob/main/INSTALL.md#youtube-yt-dlp)
+
+Please read the following wiki page for details on how to set up: [YT-DLP](https://github.com/anthonycaccese/240-MP/wiki/YT%E2%80%90DLP)
 
 ## Additional Notes
 - This is the `PN532 USB` reader we built and tested with: https://www.amazon.com/dp/B0DKTK9VS9
