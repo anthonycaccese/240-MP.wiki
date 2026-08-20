@@ -49,6 +49,7 @@ Learn about each of the modules, configuration options and hardware details:
 
 #### Community
 
-* [Ask a Question](https://github.com/anthonycaccese/240-MP/discussions/categories/q-a)
-* [Discuss an Idea](https://github.com/anthonycaccese/240-MP/discussions/categories/ideas)
-* [[Cool Projects | Cool-Projects]]
+- [Ask a Question](https://github.com/anthonycaccese/240-MP/discussions/categories/q-a)
+- [Discuss an Idea](https://github.com/anthonycaccese/240-MP/discussions/categories/ideas)
+- [[Cool Projects | Cool-Projects]]
+- [Videos](https://www.youtube.com/playlist?list=PLTbKeJmWktFjAWEi6QewphXFWtw9frVUW)
