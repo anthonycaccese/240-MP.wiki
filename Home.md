@@ -35,13 +35,7 @@ New to 240-MP? Please follow the installation guide for your platform to get up 
 
 ## Directory
 
-<table>
-<tr>
-<th width="50%">Modules</th>
-<th width="50%">Configuration</th>
-</tr>
-<tr>
-<td valign="top">
+### Modules
 
 * [[Ambient Mode | Module: Ambient Mode]]
 * [[Emby | Module: Emby]]
@@ -53,34 +47,21 @@ New to 240-MP? Please follow the installation guide for your platform to get up 
 * [[Weather | Module: Weather]]
 * [[YouTube | Module: YouTube]]
 
-</td>
-<td valign="top">
+### Configuration
 
 * [[MPV | MPV]]
 * [YT‐DLP](https://github.com/anthonycaccese/240-MP/wiki/YT%E2%80%90DLP)
 * [[Customizations | Customizations]]
 * [[Syncthing | Syncthing]]
 
-</td>
-</tr>
-<tr>
-<th>Hardware</th>
-<th>Community</th>
-</tr>
-<tr>
-<td valign="top">
+### Hardware
 
 * [[Raspberry Pi 3B | Hardware-Testing#raspberry-pi-3b]]
 * [[Raspberry Pi 4B | Hardware-Testing#raspberry-pi-4b]]
 * [[Raspberry Pi 5 | Hardware-Testing#raspberry-pi-5]]
 
-</td>
-<td valign="top">
+### Community
 
 * [Ask a Question](https://github.com/anthonycaccese/240-MP/discussions/categories/q-a)
-* [Discuss an Ideas](https://github.com/anthonycaccese/240-MP/discussions/categories/ideas)
+* [Discuss an Idea](https://github.com/anthonycaccese/240-MP/discussions/categories/ideas)
 * [[Cool Projects | Cool-Projects]]
-
-</td>
-</tr>
-</table>
