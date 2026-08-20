@@ -1,4 +1,4 @@
-This page has links to other projects that I think are amazing. Specifically ones related to helping you create a retro media experience.  
+This page has links to other projects that will help you create awesome retro media experiences
 
 ### Related Projects:
 
