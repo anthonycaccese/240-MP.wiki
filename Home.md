@@ -14,25 +14,6 @@ New to 240-MP? Please follow the installation guide for your platform to get up 
 | **macOS (Apple Silicon)** | M-series Macs | [Install on macOS](https://github.com/anthonycaccese/240-MP/blob/main/INSTALL.md#on-macos-arm) |
 | **Linux (x86_64)** | Steam Deck/Machine, Mini PCs (x86_64) | [Install on Linux/SteamOS](https://github.com/anthonycaccese/240-MP/blob/main/INSTALL.md#on-steamos--linux-x86_64) |
 
-## Videos
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://youtu.be/r-gylGDoELY">
-        <img src="https://i9.ytimg.com/vi_webp/r-gylGDoELY/maxresdefault.webp?v=6a22d176&sqp=CIDfndQG&rs=AOn4CLBQZ5rpwTyYUcX_xVadnIDKe_RDWg" alt="I Built a VCR-Styled Media Player for CRT TVs" width="100%"/>
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://youtu.be/S2hOar34miI">
-        <img src="https://i9.ytimg.com/vi/S2hOar34miI/maxresdefault.jpg?v=6a49a057&sqp=CIDfndQG&rs=AOn4CLDk3gywfPLNLcUXaRJ1xbVq2RGFbg" alt="How I watch Jellyfin and YouTube on a CRT TV" width="100%"/>
-      </a>
-    </td>
-  </tr>
-</table>
-
-[View the full YouTube playlist](https://www.youtube.com/playlist?list=PLTbKeJmWktFjAWEi6QewphXFWtw9frVUW)
-
 ## Directory
 
 ### Modules
