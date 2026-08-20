@@ -21,9 +21,15 @@
 - [[MPV | MPV]]
 - [YT‐DLP](https://github.com/anthonycaccese/240-MP/wiki/YT%E2%80%90DLP)
 - [[Customizations | Customizations]]
+- [[Syncthing | Syncthing]]
 
 ### Hardware
 
 - [[Raspberry Pi 3 | Hardware-Testing#raspberry-pi-3b]]
 - [[Raspberry Pi 4 | Hardware-Testing#raspberry-pi-4b]]
 - [[Raspberry Pi 5 | Hardware-Testing#raspberry-pi-5]]
+
+### Additional Info
+
+- [Videos](https://www.youtube.com/playlist?list=PLTbKeJmWktFjAWEi6QewphXFWtw9frVUW)
+- [Similar Projects](https://github.com/anthonycaccese/240-MP/wiki/Cool-Projects)
