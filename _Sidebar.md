@@ -32,4 +32,4 @@
 ### Additional Info
 
 - [Videos](https://www.youtube.com/playlist?list=PLTbKeJmWktFjAWEi6QewphXFWtw9frVUW)
-- [Similar Projects](https://github.com/anthonycaccese/240-MP/wiki/Cool-Projects)
+- [[Cool Projects | Cool-Projects]]
