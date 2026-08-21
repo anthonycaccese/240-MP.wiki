@@ -29,6 +29,11 @@ Contributors: [anthonycaccese](https://github.com/anthonycaccese/), [tmcleroy](h
 - Custom MPV OSC/OSD designed for CRT usage
 - Auto play next episode for TV Libraries
 
+**NFC Cards**
+- Write an NFC card for a movie, episode, season or show straight from its detail screen
+- Show and season cards can play sequentially (next unwatched episode) or shuffled
+- Shuffle cards play jukebox style and leave your watch history alone
+
 **Account**
 - Pin Auth via plex.tv/link
 - Managed account user switch
@@ -53,6 +58,25 @@ Contributors: [anthonycaccese](https://github.com/anthonycaccese/), [tmcleroy](h
 ## To Enable
 
 Go to `Settings > Plex` and set `Enabled` to `On`
+
+## NFC Cards
+
+If you also use the [NFC Reader](https://github.com/anthonycaccese/240-MP/wiki/Module:-NFC-Reader) module, you can make a physical card that plays something from your Plex library.
+
+Browse to a movie, show, season or episode and choose `Write NFC Card` — it appears just under `Play` / `View Extras`, and only when the NFC Reader module is enabled and a reader is plugged in. Tap a card when prompted, and for a show or season pick how it should play:
+
+| Mode | What it does |
+| --- | --- |
+| Sequential Episodes | Plays the next episode you haven't watched. Tap the card again another day and it carries on from where you left off |
+| Shuffle Episodes | Plays a random episode, jukebox style. Plays through every episode once before repeating any |
+
+Cards use your **currently selected server and user profile**. Tapping a card never switches servers or profiles — if the item isn't on the current server, or the current profile can't see it, you'll get a "not found on this server" message instead.
+
+Playback follows this module's own settings, so `Resume Playback`, `Video Quality` and `Auto Play Next Episode` all apply. Worth knowing: with `Auto Play Next Episode` off, a show card plays a single episode and stops, shuffle included.
+
+`Shuffle Episodes` deliberately doesn't report progress back to Plex — a shuffle card won't mark episodes watched or add them to Continue Watching, so you can leave one running without losing your place in a show you're actually working through.
+
+For the tag file format, hand-writing cards, and a note about libraries on Plex's older metadata agents, see [Plex cards](https://github.com/anthonycaccese/240-MP/wiki/Module:-NFC-Reader#plex-cards) on the NFC Reader page.
 
 ## Authentication Model
 
