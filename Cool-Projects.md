@@ -3,6 +3,7 @@ This page has links to other projects that will help you create awesome retro me
 ### Related Projects:
 
 - [How to Stream Old Movies & Shows from a VHS: The 240-MP Project](https://www.youtube.com/watch?v=o7IVcp3312Q&pp=ygUGMjQwLW1w) (credit @SolidJakeGames)
+- [Custom Mini VCR](https://www.youtube.com/shorts/viBNu9268bQ) (credit @smokeyhowle)
 
 ### Similar Projects:
 
