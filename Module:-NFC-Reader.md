@@ -74,7 +74,7 @@ Please read the following wiki page for details on how to set it up: [YT-DLP](ht
 
 A card can point at something in your Plex library instead of a file or URL, so you can make a card for a movie, a single episode, a season, or a whole show.
 
-**The easy way — let 240-MP write the card for you**
+**The easy way: let 240-MP write the card for you**
 
 1. Make sure the NFC Reader module is enabled and your reader is plugged in
 2. Open the Plex module and browse to the movie, show, season or episode you want
@@ -85,7 +85,7 @@ A card can point at something in your Plex library instead of a file or URL, so 
     - `Shuffle Episodes` — plays a random episode, jukebox style
 6. If the card already plays something else you'll be asked to confirm before it's changed
 
-That's it — the tag file is written for you in the `nfc_tags` directory, and you can rename it afterwards if you'd like a different title on screen.
+That's it, once done the tag file is written for you in the `nfc_tags` directory, and you can rename it afterwards if you'd like a different title on screen.
 
 **Writing one by hand**
 
@@ -110,8 +110,8 @@ plex://movie/5d7768257b4b6a001f79b9e6
 - The Plex module has to be enabled and signed in. If it isn't, a Plex card simply won't play
 - Cards follow the Plex module's own settings for resume, video quality and `Auto Play Next Episode`. So if you have auto play turned off, a show card plays one episode and stops — shuffle included
 - `Shuffle Episodes` deliberately **doesn't** update your watch history. A shuffle card won't mark episodes watched or fill up Continue Watching, so leaving one running doesn't disturb where you actually are in a show. It plays through every episode once in a random order before repeating any
-- Only Plex `guid` references work — IMDb/TMDb/TVDb ids can't be looked up this way
-- If a library still uses one of Plex's older metadata agents, its guids look like `com.plexapp.agents.themoviedb://335984?lang=en` instead of `plex://movie/...`. Those work fine, but they're tied to that agent — if you ever switch the library over to the newer `Plex Movie` / `Plex TV Series` agent, cards written against the old guids will stop resolving and need rewriting
+- Only Plex `guid` references work
+- If a library still uses one of Plex's older metadata agents, its guids look like `com.plexapp.agents.themoviedb://335984?lang=en` instead of `plex://movie/...`. Those work fine, but they're tied to that agent so if you ever switch the library over to the newer `Plex Movie` / `Plex TV Series` agent, cards written against the old guids will stop resolving and need rewriting
 
 ## Additional Notes
 - This is the `PN532 USB` reader we built and tested with: https://www.amazon.com/dp/B0DKTK9VS9
