@@ -4,7 +4,9 @@ We've tested with both `PN532 USB` and `ACS ACR122U` NFC readers specifically.  
 
 Contributors: [jmcerrejon](https://github.com/jmcerrejon), [anthonycaccese](https://github.com/anthonycaccese/)
 
-<img src="https://github.com/user-attachments/assets/6461b6a7-cfcf-4caf-818e-3061ef9862f9" />
+## Video Overview
+
+[![Watch on Youtube](https://github.com/user-attachments/assets/fe6b2ac8-e217-4f2b-96c8-fa491ade6f2f)](https://youtu.be/RfmdRmAbiu4?si=3qw1IOx0C1z7rpfB&t=27)
 
 ## Features
 
