@@ -1,5 +1,9 @@
 Lets you run your own `.sh` scripts from 240-MP, so it can act as a remote-friendly front end for anything else on the machine. Things like FieldStation42, RetroArch, or everyday maintenance like updating yt-dlp.
 
+## Video Overview
+
+[![Watch on Youtube](https://github.com/user-attachments/assets/47485cfd-3eae-4176-bcd4-e1103e7a2c54)](https://youtu.be/RfmdRmAbiu4?si=bH9O2nRgqCAItzaM&t=139)
+
 ## Features
 
 - Lists the `.sh` files in a folder of your choosing and runs them with a remote/controller
