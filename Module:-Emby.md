@@ -6,6 +6,10 @@ Built using Emby's public API: https://swagger.emby.media/?staticview=true
 
 Contributors: [freemchr](https://github.com/freemchr)
 
+## Video Overview
+
+[![Watch on Youtube](https://github.com/user-attachments/assets/d1c8c9f1-9189-4654-add2-701661814392)](https://youtu.be/RfmdRmAbiu4?si=rspGkMGVQli90n5e&t=280)
+
 ## Features
 
 > [!NOTE]
