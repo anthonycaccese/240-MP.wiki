@@ -7,6 +7,10 @@ Contributors: [anthonycaccese](https://github.com/anthonycaccese/)
 - Iconography from [Open-Meteo](https://github.com/open-meteo/open-meteo-website/tree/main/static/icons)
 - Default background music from the [Weatherscan Music - Complete Collection](https://archive.org/details/weatherscancompletecollection)
 
+## Video Preview
+
+[![Watch on YouTube](https://github.com/user-attachments/assets/096d4c29-86c3-4284-b1aa-76867e784559)](https://youtu.be/RfmdRmAbiu4?si=poarB5F5mcyYU4nn&t=343)
+
 ## Features
 
 - Integrates with Open-Meteo to provide weather forecasts for worldwide locations
