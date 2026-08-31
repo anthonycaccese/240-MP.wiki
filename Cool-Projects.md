@@ -4,6 +4,7 @@ This page has links to other projects that will help you create awesome retro me
 
 - [How to Stream Old Movies & Shows from a VHS: The 240-MP Project](https://www.youtube.com/watch?v=o7IVcp3312Q&pp=ygUGMjQwLW1w) (credit @SolidJakeGames)
 - [Custom Mini VCR](https://www.youtube.com/shorts/viBNu9268bQ) (credit @smokeyhowle)
+- [Flipper Zero remote for 240-MP](https://github.com/snkinard/240-MP-Flipper-Remote) (credit @snkinard)
 
 ### Similar Projects:
 
