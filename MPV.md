@@ -34,6 +34,9 @@ Please keep in mind though that 240-MP is focused on tinkering and its not guara
 So please experiment and tune your set up directly while trying options from [MPV's manual](https://mpv.io/manual/stable/).
 
 ```
+# for CRT use... tell MPV its not working with a 1:1 pixel screen.  this can gives you something much closer to an original broadcast standard of 720x480
+monitorpixelaspect=0.888889
+
 # Disable frame blending / interpolation (stops double lines & ghosting)
 interpolation=no
 
